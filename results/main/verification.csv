@@ -1,0 +1,181 @@
+sequence_id,representation,compression,decode_ok,max_abs_error,tolerance
+Ragam 1_a_Sirig,json,none,True,0.0,0.0
+Ragam 1_a_Sirig,json,gzip,True,0.0,0.0
+Ragam 1_a_Sirig,json,brotli,True,0.0,0.0
+Ragam 1_a_Sirig,protobuf,none,True,0.0,0.0
+Ragam 1_a_Sirig,protobuf,gzip,True,0.0,0.0
+Ragam 1_a_Sirig,protobuf,brotli,True,0.0,0.0
+Ragam 1_a_Sirig,qd_protobuf,none,True,5.0008296966552734e-05,5.1e-05
+Ragam 1_a_Sirig,qd_protobuf,gzip,True,5.0008296966552734e-05,5.1e-05
+Ragam 1_a_Sirig,qd_protobuf,brotli,True,5.0008296966552734e-05,5.1e-05
+Ragam 1_b_Singget,json,none,True,0.0,0.0
+Ragam 1_b_Singget,json,gzip,True,0.0,0.0
+Ragam 1_b_Singget,json,brotli,True,0.0,0.0
+Ragam 1_b_Singget,protobuf,none,True,0.0,0.0
+Ragam 1_b_Singget,protobuf,gzip,True,0.0,0.0
+Ragam 1_b_Singget,protobuf,brotli,True,0.0,0.0
+Ragam 1_b_Singget,qd_protobuf,none,True,5.0008296966552734e-05,5.1e-05
+Ragam 1_b_Singget,qd_protobuf,gzip,True,5.0008296966552734e-05,5.1e-05
+Ragam 1_b_Singget,qd_protobuf,brotli,True,5.0008296966552734e-05,5.1e-05
+Ragam 1_c_Pentangan_Singget,json,none,True,0.0,0.0
+Ragam 1_c_Pentangan_Singget,json,gzip,True,0.0,0.0
+Ragam 1_c_Pentangan_Singget,json,brotli,True,0.0,0.0
+Ragam 1_c_Pentangan_Singget,protobuf,none,True,0.0,0.0
+Ragam 1_c_Pentangan_Singget,protobuf,gzip,True,0.0,0.0
+Ragam 1_c_Pentangan_Singget,protobuf,brotli,True,0.0,0.0
+Ragam 1_c_Pentangan_Singget,qd_protobuf,none,True,5.0008296966552734e-05,5.1e-05
+Ragam 1_c_Pentangan_Singget,qd_protobuf,gzip,True,5.0008296966552734e-05,5.1e-05
+Ragam 1_c_Pentangan_Singget,qd_protobuf,brotli,True,5.0008296966552734e-05,5.1e-05
+Ragam 1_d_Ngrayung Koncer_Singget,json,none,True,0.0,0.0
+Ragam 1_d_Ngrayung Koncer_Singget,json,gzip,True,0.0,0.0
+Ragam 1_d_Ngrayung Koncer_Singget,json,brotli,True,0.0,0.0
+Ragam 1_d_Ngrayung Koncer_Singget,protobuf,none,True,0.0,0.0
+Ragam 1_d_Ngrayung Koncer_Singget,protobuf,gzip,True,0.0,0.0
+Ragam 1_d_Ngrayung Koncer_Singget,protobuf,brotli,True,0.0,0.0
+Ragam 1_d_Ngrayung Koncer_Singget,qd_protobuf,none,True,5.0008296966552734e-05,5.1e-05
+Ragam 1_d_Ngrayung Koncer_Singget,qd_protobuf,gzip,True,5.0008296966552734e-05,5.1e-05
+Ragam 1_d_Ngrayung Koncer_Singget,qd_protobuf,brotli,True,5.0008296966552734e-05,5.1e-05
+Ragam 1_e_Tumpang Tali_Singget,json,none,True,0.0,0.0
+Ragam 1_e_Tumpang Tali_Singget,json,gzip,True,0.0,0.0
+Ragam 1_e_Tumpang Tali_Singget,json,brotli,True,0.0,0.0
+Ragam 1_e_Tumpang Tali_Singget,protobuf,none,True,0.0,0.0
+Ragam 1_e_Tumpang Tali_Singget,protobuf,gzip,True,0.0,0.0
+Ragam 1_e_Tumpang Tali_Singget,protobuf,brotli,True,0.0,0.0
+Ragam 1_e_Tumpang Tali_Singget,qd_protobuf,none,True,5.0008296966552734e-05,5.1e-05
+Ragam 1_e_Tumpang Tali_Singget,qd_protobuf,gzip,True,5.0008296966552734e-05,5.1e-05
+Ragam 1_e_Tumpang Tali_Singget,qd_protobuf,brotli,True,5.0008296966552734e-05,5.1e-05
+Ragam 1_f_Sagah_Singget,json,none,True,0.0,0.0
+Ragam 1_f_Sagah_Singget,json,gzip,True,0.0,0.0
+Ragam 1_f_Sagah_Singget,json,brotli,True,0.0,0.0
+Ragam 1_f_Sagah_Singget,protobuf,none,True,0.0,0.0
+Ragam 1_f_Sagah_Singget,protobuf,gzip,True,0.0,0.0
+Ragam 1_f_Sagah_Singget,protobuf,brotli,True,0.0,0.0
+Ragam 1_f_Sagah_Singget,qd_protobuf,none,True,5.0008296966552734e-05,5.1e-05
+Ragam 1_f_Sagah_Singget,qd_protobuf,gzip,True,5.0008296966552734e-05,5.1e-05
+Ragam 1_f_Sagah_Singget,qd_protobuf,brotli,True,5.0008296966552734e-05,5.1e-05
+Ragam 1_g_Sirig_Singget,json,none,True,0.0,0.0
+Ragam 1_g_Sirig_Singget,json,gzip,True,0.0,0.0
+Ragam 1_g_Sirig_Singget,json,brotli,True,0.0,0.0
+Ragam 1_g_Sirig_Singget,protobuf,none,True,0.0,0.0
+Ragam 1_g_Sirig_Singget,protobuf,gzip,True,0.0,0.0
+Ragam 1_g_Sirig_Singget,protobuf,brotli,True,0.0,0.0
+Ragam 1_g_Sirig_Singget,qd_protobuf,none,True,5.0008296966552734e-05,5.1e-05
+Ragam 1_g_Sirig_Singget,qd_protobuf,gzip,True,5.0008296966552734e-05,5.1e-05
+Ragam 1_g_Sirig_Singget,qd_protobuf,brotli,True,5.0008296966552734e-05,5.1e-05
+Ragam 2_a_Seblak Sampur,json,none,True,0.0,0.0
+Ragam 2_a_Seblak Sampur,json,gzip,True,0.0,0.0
+Ragam 2_a_Seblak Sampur,json,brotli,True,0.0,0.0
+Ragam 2_a_Seblak Sampur,protobuf,none,True,0.0,0.0
+Ragam 2_a_Seblak Sampur,protobuf,gzip,True,0.0,0.0
+Ragam 2_a_Seblak Sampur,protobuf,brotli,True,0.0,0.0
+Ragam 2_a_Seblak Sampur,qd_protobuf,none,True,5.0008296966552734e-05,5.1e-05
+Ragam 2_a_Seblak Sampur,qd_protobuf,gzip,True,5.0008296966552734e-05,5.1e-05
+Ragam 2_a_Seblak Sampur,qd_protobuf,brotli,True,5.0008296966552734e-05,5.1e-05
+Ragam 2_b_Tumpang Tali,json,none,True,0.0,0.0
+Ragam 2_b_Tumpang Tali,json,gzip,True,0.0,0.0
+Ragam 2_b_Tumpang Tali,json,brotli,True,0.0,0.0
+Ragam 2_b_Tumpang Tali,protobuf,none,True,0.0,0.0
+Ragam 2_b_Tumpang Tali,protobuf,gzip,True,0.0,0.0
+Ragam 2_b_Tumpang Tali,protobuf,brotli,True,0.0,0.0
+Ragam 2_b_Tumpang Tali,qd_protobuf,none,True,5.0008296966552734e-05,5.1e-05
+Ragam 2_b_Tumpang Tali,qd_protobuf,gzip,True,5.0008296966552734e-05,5.1e-05
+Ragam 2_b_Tumpang Tali,qd_protobuf,brotli,True,5.0008296966552734e-05,5.1e-05
+Ragam 2_c_Ogekan_Singget,json,none,True,0.0,0.0
+Ragam 2_c_Ogekan_Singget,json,gzip,True,0.0,0.0
+Ragam 2_c_Ogekan_Singget,json,brotli,True,0.0,0.0
+Ragam 2_c_Ogekan_Singget,protobuf,none,True,0.0,0.0
+Ragam 2_c_Ogekan_Singget,protobuf,gzip,True,0.0,0.0
+Ragam 2_c_Ogekan_Singget,protobuf,brotli,True,0.0,0.0
+Ragam 2_c_Ogekan_Singget,qd_protobuf,none,True,5.0008296966552734e-05,5.1e-05
+Ragam 2_c_Ogekan_Singget,qd_protobuf,gzip,True,5.0008296966552734e-05,5.1e-05
+Ragam 2_c_Ogekan_Singget,qd_protobuf,brotli,True,5.0008296966552734e-05,5.1e-05
+Ragam 2_d_Ceklekan_Ngelit Ulap-ulap_Munyer Puser Seblak Sampur_Ogekan_Singget,json,none,True,0.0,0.0
+Ragam 2_d_Ceklekan_Ngelit Ulap-ulap_Munyer Puser Seblak Sampur_Ogekan_Singget,json,gzip,True,0.0,0.0
+Ragam 2_d_Ceklekan_Ngelit Ulap-ulap_Munyer Puser Seblak Sampur_Ogekan_Singget,json,brotli,True,0.0,0.0
+Ragam 2_d_Ceklekan_Ngelit Ulap-ulap_Munyer Puser Seblak Sampur_Ogekan_Singget,protobuf,none,True,0.0,0.0
+Ragam 2_d_Ceklekan_Ngelit Ulap-ulap_Munyer Puser Seblak Sampur_Ogekan_Singget,protobuf,gzip,True,0.0,0.0
+Ragam 2_d_Ceklekan_Ngelit Ulap-ulap_Munyer Puser Seblak Sampur_Ogekan_Singget,protobuf,brotli,True,0.0,0.0
+Ragam 2_d_Ceklekan_Ngelit Ulap-ulap_Munyer Puser Seblak Sampur_Ogekan_Singget,qd_protobuf,none,True,5.0008296966552734e-05,5.1e-05
+Ragam 2_d_Ceklekan_Ngelit Ulap-ulap_Munyer Puser Seblak Sampur_Ogekan_Singget,qd_protobuf,gzip,True,5.0008296966552734e-05,5.1e-05
+Ragam 2_d_Ceklekan_Ngelit Ulap-ulap_Munyer Puser Seblak Sampur_Ogekan_Singget,qd_protobuf,brotli,True,5.0008296966552734e-05,5.1e-05
+Ragam 2_e_Ceklekan Rangkep_Singget,json,none,True,0.0,0.0
+Ragam 2_e_Ceklekan Rangkep_Singget,json,gzip,True,0.0,0.0
+Ragam 2_e_Ceklekan Rangkep_Singget,json,brotli,True,0.0,0.0
+Ragam 2_e_Ceklekan Rangkep_Singget,protobuf,none,True,0.0,0.0
+Ragam 2_e_Ceklekan Rangkep_Singget,protobuf,gzip,True,0.0,0.0
+Ragam 2_e_Ceklekan Rangkep_Singget,protobuf,brotli,True,0.0,0.0
+Ragam 2_e_Ceklekan Rangkep_Singget,qd_protobuf,none,True,5.0008296966552734e-05,5.1e-05
+Ragam 2_e_Ceklekan Rangkep_Singget,qd_protobuf,gzip,True,5.0008296966552734e-05,5.1e-05
+Ragam 2_e_Ceklekan Rangkep_Singget,qd_protobuf,brotli,True,5.0008296966552734e-05,5.1e-05
+Ragam 2_f_Ceklekan_Ogekan_Singget Kebyok Sampur_Gejug Lembean,json,none,True,0.0,0.0
+Ragam 2_f_Ceklekan_Ogekan_Singget Kebyok Sampur_Gejug Lembean,json,gzip,True,0.0,0.0
+Ragam 2_f_Ceklekan_Ogekan_Singget Kebyok Sampur_Gejug Lembean,json,brotli,True,0.0,0.0
+Ragam 2_f_Ceklekan_Ogekan_Singget Kebyok Sampur_Gejug Lembean,protobuf,none,True,0.0,0.0
+Ragam 2_f_Ceklekan_Ogekan_Singget Kebyok Sampur_Gejug Lembean,protobuf,gzip,True,0.0,0.0
+Ragam 2_f_Ceklekan_Ogekan_Singget Kebyok Sampur_Gejug Lembean,protobuf,brotli,True,0.0,0.0
+Ragam 2_f_Ceklekan_Ogekan_Singget Kebyok Sampur_Gejug Lembean,qd_protobuf,none,True,5.0008296966552734e-05,5.1e-05
+Ragam 2_f_Ceklekan_Ogekan_Singget Kebyok Sampur_Gejug Lembean,qd_protobuf,gzip,True,5.0008296966552734e-05,5.1e-05
+Ragam 2_f_Ceklekan_Ogekan_Singget Kebyok Sampur_Gejug Lembean,qd_protobuf,brotli,True,5.0008296966552734e-05,5.1e-05
+Ragam 2_g_Laku Jinjit Egol Nyiji_Singget,json,none,True,0.0,0.0
+Ragam 2_g_Laku Jinjit Egol Nyiji_Singget,json,gzip,True,0.0,0.0
+Ragam 2_g_Laku Jinjit Egol Nyiji_Singget,json,brotli,True,0.0,0.0
+Ragam 2_g_Laku Jinjit Egol Nyiji_Singget,protobuf,none,True,0.0,0.0
+Ragam 2_g_Laku Jinjit Egol Nyiji_Singget,protobuf,gzip,True,0.0,0.0
+Ragam 2_g_Laku Jinjit Egol Nyiji_Singget,protobuf,brotli,True,0.0,0.0
+Ragam 2_g_Laku Jinjit Egol Nyiji_Singget,qd_protobuf,none,True,5.0008296966552734e-05,5.1e-05
+Ragam 2_g_Laku Jinjit Egol Nyiji_Singget,qd_protobuf,gzip,True,5.0008296966552734e-05,5.1e-05
+Ragam 2_g_Laku Jinjit Egol Nyiji_Singget,qd_protobuf,brotli,True,5.0008296966552734e-05,5.1e-05
+Ragam 2_h_Sirig_Singget,json,none,True,0.0,0.0
+Ragam 2_h_Sirig_Singget,json,gzip,True,0.0,0.0
+Ragam 2_h_Sirig_Singget,json,brotli,True,0.0,0.0
+Ragam 2_h_Sirig_Singget,protobuf,none,True,0.0,0.0
+Ragam 2_h_Sirig_Singget,protobuf,gzip,True,0.0,0.0
+Ragam 2_h_Sirig_Singget,protobuf,brotli,True,0.0,0.0
+Ragam 2_h_Sirig_Singget,qd_protobuf,none,True,5.0008296966552734e-05,5.1e-05
+Ragam 2_h_Sirig_Singget,qd_protobuf,gzip,True,5.0008296966552734e-05,5.1e-05
+Ragam 2_h_Sirig_Singget,qd_protobuf,brotli,True,5.0008296966552734e-05,5.1e-05
+Ragam 3_a_Ngrayung Koncer_Tumpang Tali_Singget Sagah,json,none,True,0.0,0.0
+Ragam 3_a_Ngrayung Koncer_Tumpang Tali_Singget Sagah,json,gzip,True,0.0,0.0
+Ragam 3_a_Ngrayung Koncer_Tumpang Tali_Singget Sagah,json,brotli,True,0.0,0.0
+Ragam 3_a_Ngrayung Koncer_Tumpang Tali_Singget Sagah,protobuf,none,True,0.0,0.0
+Ragam 3_a_Ngrayung Koncer_Tumpang Tali_Singget Sagah,protobuf,gzip,True,0.0,0.0
+Ragam 3_a_Ngrayung Koncer_Tumpang Tali_Singget Sagah,protobuf,brotli,True,0.0,0.0
+Ragam 3_a_Ngrayung Koncer_Tumpang Tali_Singget Sagah,qd_protobuf,none,True,5.0008296966552734e-05,5.1e-05
+Ragam 3_a_Ngrayung Koncer_Tumpang Tali_Singget Sagah,qd_protobuf,gzip,True,5.0008296966552734e-05,5.1e-05
+Ragam 3_a_Ngrayung Koncer_Tumpang Tali_Singget Sagah,qd_protobuf,brotli,True,5.0008296966552734e-05,5.1e-05
+Ragam 3_b_Seblak Ngincik Atas-Bawah,json,none,True,0.0,0.0
+Ragam 3_b_Seblak Ngincik Atas-Bawah,json,gzip,True,0.0,0.0
+Ragam 3_b_Seblak Ngincik Atas-Bawah,json,brotli,True,0.0,0.0
+Ragam 3_b_Seblak Ngincik Atas-Bawah,protobuf,none,True,0.0,0.0
+Ragam 3_b_Seblak Ngincik Atas-Bawah,protobuf,gzip,True,0.0,0.0
+Ragam 3_b_Seblak Ngincik Atas-Bawah,protobuf,brotli,True,0.0,0.0
+Ragam 3_b_Seblak Ngincik Atas-Bawah,qd_protobuf,none,True,5.0008296966552734e-05,5.1e-05
+Ragam 3_b_Seblak Ngincik Atas-Bawah,qd_protobuf,gzip,True,5.0008296966552734e-05,5.1e-05
+Ragam 3_b_Seblak Ngincik Atas-Bawah,qd_protobuf,brotli,True,5.0008296966552734e-05,5.1e-05
+Ragam 3_c_Lembean_Singget,json,none,True,0.0,0.0
+Ragam 3_c_Lembean_Singget,json,gzip,True,0.0,0.0
+Ragam 3_c_Lembean_Singget,json,brotli,True,0.0,0.0
+Ragam 3_c_Lembean_Singget,protobuf,none,True,0.0,0.0
+Ragam 3_c_Lembean_Singget,protobuf,gzip,True,0.0,0.0
+Ragam 3_c_Lembean_Singget,protobuf,brotli,True,0.0,0.0
+Ragam 3_c_Lembean_Singget,qd_protobuf,none,True,5.0008296966552734e-05,5.1e-05
+Ragam 3_c_Lembean_Singget,qd_protobuf,gzip,True,5.0008296966552734e-05,5.1e-05
+Ragam 3_c_Lembean_Singget,qd_protobuf,brotli,True,5.0008296966552734e-05,5.1e-05
+Ragam 3_d_Tumpang Tali_Munyer Puser Seblak Sampur_Singget,json,none,True,0.0,0.0
+Ragam 3_d_Tumpang Tali_Munyer Puser Seblak Sampur_Singget,json,gzip,True,0.0,0.0
+Ragam 3_d_Tumpang Tali_Munyer Puser Seblak Sampur_Singget,json,brotli,True,0.0,0.0
+Ragam 3_d_Tumpang Tali_Munyer Puser Seblak Sampur_Singget,protobuf,none,True,0.0,0.0
+Ragam 3_d_Tumpang Tali_Munyer Puser Seblak Sampur_Singget,protobuf,gzip,True,0.0,0.0
+Ragam 3_d_Tumpang Tali_Munyer Puser Seblak Sampur_Singget,protobuf,brotli,True,0.0,0.0
+Ragam 3_d_Tumpang Tali_Munyer Puser Seblak Sampur_Singget,qd_protobuf,none,True,5.0008296966552734e-05,5.1e-05
+Ragam 3_d_Tumpang Tali_Munyer Puser Seblak Sampur_Singget,qd_protobuf,gzip,True,5.0008296966552734e-05,5.1e-05
+Ragam 3_d_Tumpang Tali_Munyer Puser Seblak Sampur_Singget,qd_protobuf,brotli,True,5.0008296966552734e-05,5.1e-05
+Ragam 3_e_Konceran_Singget_Sirig,json,none,True,0.0,0.0
+Ragam 3_e_Konceran_Singget_Sirig,json,gzip,True,0.0,0.0
+Ragam 3_e_Konceran_Singget_Sirig,json,brotli,True,0.0,0.0
+Ragam 3_e_Konceran_Singget_Sirig,protobuf,none,True,0.0,0.0
+Ragam 3_e_Konceran_Singget_Sirig,protobuf,gzip,True,0.0,0.0
+Ragam 3_e_Konceran_Singget_Sirig,protobuf,brotli,True,0.0,0.0
+Ragam 3_e_Konceran_Singget_Sirig,qd_protobuf,none,True,5.0008296966552734e-05,5.1e-05
+Ragam 3_e_Konceran_Singget_Sirig,qd_protobuf,gzip,True,5.0008296966552734e-05,5.1e-05
+Ragam 3_e_Konceran_Singget_Sirig,qd_protobuf,brotli,True,5.0008296966552734e-05,5.1e-05

@@ -1,0 +1,94 @@
+section,item,metric,median,min,max
+a_jitter_group,body,median|d2| mm (clip median of landmark medians),19.773,9.5251,29.177
+a_jitter_group,face,median|d2| mm (clip median of landmark medians),16.513,6.2143,29.324
+a_jitter_group,face/body ratio,ratio per clip,0.80914,0.55237,1.2504
+a_jitter_landmark,lm0,median|d2| mm,16.97,7.2664,29.606
+a_jitter_landmark,lm1,median|d2| mm,16.65,6.2441,29.306
+a_jitter_landmark,lm2,median|d2| mm,16.412,6.1798,29.347
+a_jitter_landmark,lm3,median|d2| mm,16.494,6.1971,29.324
+a_jitter_landmark,lm4,median|d2| mm,16.944,6.3349,29.879
+a_jitter_landmark,lm5,median|d2| mm,16.959,6.4461,30.29
+a_jitter_landmark,lm6,median|d2| mm,16.89,6.4133,30.035
+a_jitter_landmark,lm7,median|d2| mm,13.379,4.7968,25.674
+a_jitter_landmark,lm8,median|d2| mm,12.895,5.1523,26.217
+a_jitter_landmark,lm9,median|d2| mm,14.659,5.7779,25.72
+a_jitter_landmark,lm10,median|d2| mm,15.136,6.2143,26.394
+a_jitter_landmark,lm11,median|d2| mm,9.85,5.5389,16.371
+a_jitter_landmark,lm12,median|d2| mm,9.3623,4.5016,17.76
+a_jitter_landmark,lm13,median|d2| mm,13.718,8.7922,20.73
+a_jitter_landmark,lm14,median|d2| mm,14.704,7.5196,21.249
+a_jitter_landmark,lm15,median|d2| mm,19.667,13.438,30.809
+a_jitter_landmark,lm16,median|d2| mm,18.771,9.352,30.545
+a_jitter_landmark,lm17,median|d2| mm,22.218,15.074,35.517
+a_jitter_landmark,lm18,median|d2| mm,21.133,10.467,34.329
+a_jitter_landmark,lm19,median|d2| mm,23.056,15.252,36.917
+a_jitter_landmark,lm20,median|d2| mm,21.49,10.255,34.323
+a_jitter_landmark,lm21,median|d2| mm,20.114,13.887,32.526
+a_jitter_landmark,lm22,median|d2| mm,19.527,9.6011,30.743
+a_jitter_landmark,lm23,median|d2| mm,0.74753,0.40322,1.1388
+a_jitter_landmark,lm24,median|d2| mm,0.76509,0.40861,1.157
+a_jitter_landmark,lm25,median|d2| mm,17.001,5.4733,25.51
+a_jitter_landmark,lm26,median|d2| mm,13.153,3.945,18.42
+a_jitter_landmark,lm27,median|d2| mm,26.585,9.5523,34.06
+a_jitter_landmark,lm28,median|d2| mm,19.02,6.8172,27.635
+a_jitter_landmark,lm29,median|d2| mm,28.293,10.062,36.493
+a_jitter_landmark,lm30,median|d2| mm,20.271,7.6126,28.399
+a_jitter_landmark,lm31,median|d2| mm,31.764,11.821,41.487
+a_jitter_landmark,lm32,median|d2| mm,23.173,9.498,32.588
+b_rigidity_group,body,CV % (clip median over pairs),7.8734,4.4081,11.904
+b_rigidity_group,face,CV % (clip median over pairs),16.123,10.311,24.108
+b_rigidity_pair,face 2-5 (mean len 44.7 mm),CV %,24.082,14.875,38.579
+b_rigidity_pair,face 1-4 (mean len 29.3 mm),CV %,21.304,11.296,28.74
+b_rigidity_pair,face 3-6 (mean len 22.1 mm),CV %,40.743,19.581,56.783
+b_rigidity_pair,face 7-8 (mean len 137.3 mm),CV %,9.1325,6.138,12.526
+b_rigidity_pair,face 0-9 (mean len 57.4 mm),CV %,12.772,6.7689,19.69
+b_rigidity_pair,face 0-10 (mean len 50.8 mm),CV %,16.654,7.2016,24.108
+b_rigidity_pair,face 9-10 (mean len 52.6 mm),CV %,19.933,11.747,41.857
+b_rigidity_pair,face 7-0 (mean len 136.7 mm),CV %,12.168,7.5494,15.992
+b_rigidity_pair,face 8-0 (mean len 130.7 mm),CV %,11.879,9.4147,16.287
+b_rigidity_pair,body 11-13 (mean len 214.7 mm),CV %,11.012,7.0379,16.675
+b_rigidity_pair,body 13-15 (mean len 215.7 mm),CV %,17.848,10.324,25.879
+b_rigidity_pair,body 12-14 (mean len 278.6 mm),CV %,7.2743,3.6907,15.228
+b_rigidity_pair,body 14-16 (mean len 236.4 mm),CV %,13.513,5.9039,31.76
+b_rigidity_pair,body 23-25 (mean len 400.5 mm),CV %,5.3996,3.9929,12.559
+b_rigidity_pair,body 25-27 (mean len 389.1 mm),CV %,7.1071,4.8664,11.211
+b_rigidity_pair,body 24-26 (mean len 330.7 mm),CV %,6.5595,4.2532,11.754
+b_rigidity_pair,body 26-28 (mean len 425.0 mm),CV %,5.0984,2.5019,8.2635
+b_rigidity_pair,body 11-12 (mean len 340.9 mm),CV %,7.5036,3.082,14.927
+b_rigidity_pair,body 23-24 (mean len 203.7 mm),CV %,7.735,3.2935,13.201
+c_bodyonly_payload,json+none,bytes_22_body,9.3071e+05,4.169e+05,1.5785e+06
+c_bodyonly_payload,json+none,reduction_vs_json33_raw_pct,31.966,31.831,32.241
+c_bodyonly_payload,json+none,reduction_vs_same_config_33_pct,31.966,31.831,32.241
+c_bodyonly_payload,json+none,reduction_33_vs_json33_raw_pct,0,0,0
+c_bodyonly_payload,json+gzip,bytes_22_body,3.3427e+05,1.4802e+05,5.6806e+05
+c_bodyonly_payload,json+gzip,reduction_vs_json33_raw_pct,75.786,75.402,76.497
+c_bodyonly_payload,json+gzip,reduction_vs_same_config_33_pct,31.499,31.138,31.899
+c_bodyonly_payload,json+gzip,reduction_33_vs_json33_raw_pct,64.621,64.019,65.525
+c_bodyonly_payload,json+brotli,bytes_22_body,2.2609e+05,1.0142e+05,3.8978e+05
+c_bodyonly_payload,json+brotli,reduction_vs_json33_raw_pct,83.434,82.671,84.489
+c_bodyonly_payload,json+brotli,reduction_vs_same_config_33_pct,31.717,30.563,32.385
+c_bodyonly_payload,json+brotli,reduction_33_vs_json33_raw_pct,75.731,74.549,77.377
+c_bodyonly_payload,protobuf+none,bytes_22_body,3.8264e+05,1.7124e+05,6.5132e+05
+c_bodyonly_payload,protobuf+none,reduction_vs_json33_raw_pct,71.927,71.815,72.184
+c_bodyonly_payload,protobuf+none,reduction_vs_same_config_33_pct,32.441,32.428,32.478
+c_bodyonly_payload,protobuf+none,reduction_33_vs_json33_raw_pct,58.445,58.283,58.818
+c_bodyonly_payload,protobuf+gzip,bytes_22_body,3.4096e+05,1.5241e+05,5.8108e+05
+c_bodyonly_payload,protobuf+gzip,reduction_vs_json33_raw_pct,75.119,74.906,75.373
+c_bodyonly_payload,protobuf+gzip,reduction_vs_same_config_33_pct,31.599,31.062,32.41
+c_bodyonly_payload,protobuf+gzip,reduction_33_vs_json33_raw_pct,63.646,63.093,64.045
+c_bodyonly_payload,protobuf+brotli,bytes_22_body,3.1004e+05,1.3855e+05,5.3525e+05
+c_bodyonly_payload,protobuf+brotli,reduction_vs_json33_raw_pct,77.323,76.622,78.567
+c_bodyonly_payload,protobuf+brotli,reduction_vs_same_config_33_pct,31.537,30.556,32.267
+c_bodyonly_payload,protobuf+brotli,reduction_33_vs_json33_raw_pct,67.043,65.804,68.623
+c_bodyonly_payload,qd_protobuf+none,bytes_22_body,1.2684e+05,57412,2.1972e+05
+c_bodyonly_payload,qd_protobuf+none,reduction_vs_json33_raw_pct,90.633,89.95,91.399
+c_bodyonly_payload,qd_protobuf+none,reduction_vs_same_config_33_pct,31.13,29.875,32.283
+c_bodyonly_payload,qd_protobuf+none,reduction_33_vs_json33_raw_pct,86.363,85.454,87.594
+c_bodyonly_payload,qd_protobuf+gzip,bytes_22_body,1.0502e+05,48405,1.8873e+05
+c_bodyonly_payload,qd_protobuf+gzip,reduction_vs_json33_raw_pct,92.07,91.358,93.109
+c_bodyonly_payload,qd_protobuf+gzip,reduction_vs_same_config_33_pct,29.655,27.972,30.963
+c_bodyonly_payload,qd_protobuf+gzip,reduction_33_vs_json33_raw_pct,88.782,87.729,90.332
+c_bodyonly_payload,qd_protobuf+brotli,bytes_22_body,93196,43213,1.6743e+05
+c_bodyonly_payload,qd_protobuf+brotli,reduction_vs_json33_raw_pct,92.972,92.377,93.93
+c_bodyonly_payload,qd_protobuf+brotli,reduction_vs_same_config_33_pct,30.097,28.314,31.246
+c_bodyonly_payload,qd_protobuf+brotli,reduction_33_vs_json33_raw_pct,89.994,89.092,91.441

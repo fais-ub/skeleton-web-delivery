@@ -1,0 +1,42 @@
+{
+  "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.8078.4 Safari/537.36",
+  "browser_version": "156.0.8078.4",
+  "node": "v20.18.0",
+  "playwright_version": "1.64.0",
+  "protobufjs_version": "7.6.6",
+  "profiles": [
+    {
+      "key": "f",
+      "name": "fast_100Mbps",
+      "mbps": 100,
+      "rtt": 20,
+      "runs": 5
+    },
+    {
+      "key": "b",
+      "name": "broadband_20Mbps",
+      "mbps": 20,
+      "rtt": 40,
+      "runs": 5
+    },
+    {
+      "key": "m",
+      "name": "mobile_5Mbps",
+      "mbps": 5,
+      "rtt": 100,
+      "runs": 5
+    },
+    {
+      "key": "c",
+      "name": "constrained_1Mbps",
+      "mbps": 1,
+      "rtt": 300,
+      "runs": 3
+    }
+  ],
+  "warmup_rounds_per_clip": 1,
+  "seed": 2027,
+  "constrained_clips": 20,
+  "started": "2026-11-20T05:26:42.197Z",
+  "finished": "2026-11-20T06:33:00.726Z"
+}

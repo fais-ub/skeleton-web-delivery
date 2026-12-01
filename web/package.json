@@ -1,0 +1,13 @@
+{
+  "name": "skeleton-bench-web",
+  "private": true,
+  "type": "module",
+  "description": "Browser-side decoding benchmark for dance-skeleton payloads",
+  "scripts": {
+    "bench": "node run_browser_bench.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.48.0",
+    "protobufjs": "^7.4.0"
+  }
+}

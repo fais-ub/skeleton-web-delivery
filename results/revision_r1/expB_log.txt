@@ -1,0 +1,221 @@
+clip 1/20, step 1/3 jitter (1126 triples)
+clip 1/20, step 2/3 rigidity
+clip 1/20, step 3/3 payload config 1/9 json none
+clip 1/20, step 3/3 payload config 2/9 json gzip
+clip 1/20, step 3/3 payload config 3/9 json brotli
+clip 1/20, step 3/3 payload config 4/9 protobuf none
+clip 1/20, step 3/3 payload config 5/9 protobuf gzip
+clip 1/20, step 3/3 payload config 6/9 protobuf brotli
+clip 1/20, step 3/3 payload config 7/9 qd_protobuf none
+clip 1/20, step 3/3 payload config 8/9 qd_protobuf gzip
+clip 1/20, step 3/3 payload config 9/9 qd_protobuf brotli
+clip 2/20, step 1/3 jitter (514 triples)
+clip 2/20, step 2/3 rigidity
+clip 2/20, step 3/3 payload config 1/9 json none
+clip 2/20, step 3/3 payload config 2/9 json gzip
+clip 2/20, step 3/3 payload config 3/9 json brotli
+clip 2/20, step 3/3 payload config 4/9 protobuf none
+clip 2/20, step 3/3 payload config 5/9 protobuf gzip
+clip 2/20, step 3/3 payload config 6/9 protobuf brotli
+clip 2/20, step 3/3 payload config 7/9 qd_protobuf none
+clip 2/20, step 3/3 payload config 8/9 qd_protobuf gzip
+clip 2/20, step 3/3 payload config 9/9 qd_protobuf brotli
+clip 3/20, step 1/3 jitter (1126 triples)
+clip 3/20, step 2/3 rigidity
+clip 3/20, step 3/3 payload config 1/9 json none
+clip 3/20, step 3/3 payload config 2/9 json gzip
+clip 3/20, step 3/3 payload config 3/9 json brotli
+clip 3/20, step 3/3 payload config 4/9 protobuf none
+clip 3/20, step 3/3 payload config 5/9 protobuf gzip
+clip 3/20, step 3/3 payload config 6/9 protobuf brotli
+clip 3/20, step 3/3 payload config 7/9 qd_protobuf none
+clip 3/20, step 3/3 payload config 8/9 qd_protobuf gzip
+clip 3/20, step 3/3 payload config 9/9 qd_protobuf brotli
+clip 4/20, step 1/3 jitter (1066 triples)
+clip 4/20, step 2/3 rigidity
+clip 4/20, step 3/3 payload config 1/9 json none
+clip 4/20, step 3/3 payload config 2/9 json gzip
+clip 4/20, step 3/3 payload config 3/9 json brotli
+clip 4/20, step 3/3 payload config 4/9 protobuf none
+clip 4/20, step 3/3 payload config 5/9 protobuf gzip
+clip 4/20, step 3/3 payload config 6/9 protobuf brotli
+clip 4/20, step 3/3 payload config 7/9 qd_protobuf none
+clip 4/20, step 3/3 payload config 8/9 qd_protobuf gzip
+clip 4/20, step 3/3 payload config 9/9 qd_protobuf brotli
+clip 5/20, step 1/3 jitter (1102 triples)
+clip 5/20, step 2/3 rigidity
+clip 5/20, step 3/3 payload config 1/9 json none
+clip 5/20, step 3/3 payload config 2/9 json gzip
+clip 5/20, step 3/3 payload config 3/9 json brotli
+clip 5/20, step 3/3 payload config 4/9 protobuf none
+clip 5/20, step 3/3 payload config 5/9 protobuf gzip
+clip 5/20, step 3/3 payload config 6/9 protobuf brotli
+clip 5/20, step 3/3 payload config 7/9 qd_protobuf none
+clip 5/20, step 3/3 payload config 8/9 qd_protobuf gzip
+clip 5/20, step 3/3 payload config 9/9 qd_protobuf brotli
+clip 6/20, step 1/3 jitter (1018 triples)
+clip 6/20, step 2/3 rigidity
+clip 6/20, step 3/3 payload config 1/9 json none
+clip 6/20, step 3/3 payload config 2/9 json gzip
+clip 6/20, step 3/3 payload config 3/9 json brotli
+clip 6/20, step 3/3 payload config 4/9 protobuf none
+clip 6/20, step 3/3 payload config 5/9 protobuf gzip
+clip 6/20, step 3/3 payload config 6/9 protobuf brotli
+clip 6/20, step 3/3 payload config 7/9 qd_protobuf none
+clip 6/20, step 3/3 payload config 8/9 qd_protobuf gzip
+clip 6/20, step 3/3 payload config 9/9 qd_protobuf brotli
+clip 7/20, step 1/3 jitter (970 triples)
+clip 7/20, step 2/3 rigidity
+clip 7/20, step 3/3 payload config 1/9 json none
+clip 7/20, step 3/3 payload config 2/9 json gzip
+clip 7/20, step 3/3 payload config 3/9 json brotli
+clip 7/20, step 3/3 payload config 4/9 protobuf none
+clip 7/20, step 3/3 payload config 5/9 protobuf gzip
+clip 7/20, step 3/3 payload config 6/9 protobuf brotli
+clip 7/20, step 3/3 payload config 7/9 qd_protobuf none
+clip 7/20, step 3/3 payload config 8/9 qd_protobuf gzip
+clip 7/20, step 3/3 payload config 9/9 qd_protobuf brotli
+clip 8/20, step 1/3 jitter (658 triples)
+clip 8/20, step 2/3 rigidity
+clip 8/20, step 3/3 payload config 1/9 json none
+clip 8/20, step 3/3 payload config 2/9 json gzip
+clip 8/20, step 3/3 payload config 3/9 json brotli
+clip 8/20, step 3/3 payload config 4/9 protobuf none
+clip 8/20, step 3/3 payload config 5/9 protobuf gzip
+clip 8/20, step 3/3 payload config 6/9 protobuf brotli
+clip 8/20, step 3/3 payload config 7/9 qd_protobuf none
+clip 8/20, step 3/3 payload config 8/9 qd_protobuf gzip
+clip 8/20, step 3/3 payload config 9/9 qd_protobuf brotli
+clip 9/20, step 1/3 jitter (694 triples)
+clip 9/20, step 2/3 rigidity
+clip 9/20, step 3/3 payload config 1/9 json none
+clip 9/20, step 3/3 payload config 2/9 json gzip
+clip 9/20, step 3/3 payload config 3/9 json brotli
+clip 9/20, step 3/3 payload config 4/9 protobuf none
+clip 9/20, step 3/3 payload config 5/9 protobuf gzip
+clip 9/20, step 3/3 payload config 6/9 protobuf brotli
+clip 9/20, step 3/3 payload config 7/9 qd_protobuf none
+clip 9/20, step 3/3 payload config 8/9 qd_protobuf gzip
+clip 9/20, step 3/3 payload config 9/9 qd_protobuf brotli
+clip 10/20, step 1/3 jitter (466 triples)
+clip 10/20, step 2/3 rigidity
+clip 10/20, step 3/3 payload config 1/9 json none
+clip 10/20, step 3/3 payload config 2/9 json gzip
+clip 10/20, step 3/3 payload config 3/9 json brotli
+clip 10/20, step 3/3 payload config 4/9 protobuf none
+clip 10/20, step 3/3 payload config 5/9 protobuf gzip
+clip 10/20, step 3/3 payload config 6/9 protobuf brotli
+clip 10/20, step 3/3 payload config 7/9 qd_protobuf none
+clip 10/20, step 3/3 payload config 8/9 qd_protobuf gzip
+clip 10/20, step 3/3 payload config 9/9 qd_protobuf brotli
+clip 11/20, step 1/3 jitter (1342 triples)
+clip 11/20, step 2/3 rigidity
+clip 11/20, step 3/3 payload config 1/9 json none
+clip 11/20, step 3/3 payload config 2/9 json gzip
+clip 11/20, step 3/3 payload config 3/9 json brotli
+clip 11/20, step 3/3 payload config 4/9 protobuf none
+clip 11/20, step 3/3 payload config 5/9 protobuf gzip
+clip 11/20, step 3/3 payload config 6/9 protobuf brotli
+clip 11/20, step 3/3 payload config 7/9 qd_protobuf none
+clip 11/20, step 3/3 payload config 8/9 qd_protobuf gzip
+clip 11/20, step 3/3 payload config 9/9 qd_protobuf brotli
+clip 12/20, step 1/3 jitter (1270 triples)
+clip 12/20, step 2/3 rigidity
+clip 12/20, step 3/3 payload config 1/9 json none
+clip 12/20, step 3/3 payload config 2/9 json gzip
+clip 12/20, step 3/3 payload config 3/9 json brotli
+clip 12/20, step 3/3 payload config 4/9 protobuf none
+clip 12/20, step 3/3 payload config 5/9 protobuf gzip
+clip 12/20, step 3/3 payload config 6/9 protobuf brotli
+clip 12/20, step 3/3 payload config 7/9 qd_protobuf none
+clip 12/20, step 3/3 payload config 8/9 qd_protobuf gzip
+clip 12/20, step 3/3 payload config 9/9 qd_protobuf brotli
+clip 13/20, step 1/3 jitter (1774 triples)
+clip 13/20, step 2/3 rigidity
+clip 13/20, step 3/3 payload config 1/9 json none
+clip 13/20, step 3/3 payload config 2/9 json gzip
+clip 13/20, step 3/3 payload config 3/9 json brotli
+clip 13/20, step 3/3 payload config 4/9 protobuf none
+clip 13/20, step 3/3 payload config 5/9 protobuf gzip
+clip 13/20, step 3/3 payload config 6/9 protobuf brotli
+clip 13/20, step 3/3 payload config 7/9 qd_protobuf none
+clip 13/20, step 3/3 payload config 8/9 qd_protobuf gzip
+clip 13/20, step 3/3 payload config 9/9 qd_protobuf brotli
+clip 14/20, step 1/3 jitter (1366 triples)
+clip 14/20, step 2/3 rigidity
+clip 14/20, step 3/3 payload config 1/9 json none
+clip 14/20, step 3/3 payload config 2/9 json gzip
+clip 14/20, step 3/3 payload config 3/9 json brotli
+clip 14/20, step 3/3 payload config 4/9 protobuf none
+clip 14/20, step 3/3 payload config 5/9 protobuf gzip
+clip 14/20, step 3/3 payload config 6/9 protobuf brotli
+clip 14/20, step 3/3 payload config 7/9 qd_protobuf none
+clip 14/20, step 3/3 payload config 8/9 qd_protobuf gzip
+clip 14/20, step 3/3 payload config 9/9 qd_protobuf brotli
+clip 15/20, step 1/3 jitter (970 triples)
+clip 15/20, step 2/3 rigidity
+clip 15/20, step 3/3 payload config 1/9 json none
+clip 15/20, step 3/3 payload config 2/9 json gzip
+clip 15/20, step 3/3 payload config 3/9 json brotli
+clip 15/20, step 3/3 payload config 4/9 protobuf none
+clip 15/20, step 3/3 payload config 5/9 protobuf gzip
+clip 15/20, step 3/3 payload config 6/9 protobuf brotli
+clip 15/20, step 3/3 payload config 7/9 qd_protobuf none
+clip 15/20, step 3/3 payload config 8/9 qd_protobuf gzip
+clip 15/20, step 3/3 payload config 9/9 qd_protobuf brotli
+clip 16/20, step 1/3 jitter (814 triples)
+clip 16/20, step 2/3 rigidity
+clip 16/20, step 3/3 payload config 1/9 json none
+clip 16/20, step 3/3 payload config 2/9 json gzip
+clip 16/20, step 3/3 payload config 3/9 json brotli
+clip 16/20, step 3/3 payload config 4/9 protobuf none
+clip 16/20, step 3/3 payload config 5/9 protobuf gzip
+clip 16/20, step 3/3 payload config 6/9 protobuf brotli
+clip 16/20, step 3/3 payload config 7/9 qd_protobuf none
+clip 16/20, step 3/3 payload config 8/9 qd_protobuf gzip
+clip 16/20, step 3/3 payload config 9/9 qd_protobuf brotli
+clip 17/20, step 1/3 jitter (850 triples)
+clip 17/20, step 2/3 rigidity
+clip 17/20, step 3/3 payload config 1/9 json none
+clip 17/20, step 3/3 payload config 2/9 json gzip
+clip 17/20, step 3/3 payload config 3/9 json brotli
+clip 17/20, step 3/3 payload config 4/9 protobuf none
+clip 17/20, step 3/3 payload config 5/9 protobuf gzip
+clip 17/20, step 3/3 payload config 6/9 protobuf brotli
+clip 17/20, step 3/3 payload config 7/9 qd_protobuf none
+clip 17/20, step 3/3 payload config 8/9 qd_protobuf gzip
+clip 17/20, step 3/3 payload config 9/9 qd_protobuf brotli
+clip 18/20, step 1/3 jitter (1162 triples)
+clip 18/20, step 2/3 rigidity
+clip 18/20, step 3/3 payload config 1/9 json none
+clip 18/20, step 3/3 payload config 2/9 json gzip
+clip 18/20, step 3/3 payload config 3/9 json brotli
+clip 18/20, step 3/3 payload config 4/9 protobuf none
+clip 18/20, step 3/3 payload config 5/9 protobuf gzip
+clip 18/20, step 3/3 payload config 6/9 protobuf brotli
+clip 18/20, step 3/3 payload config 7/9 qd_protobuf none
+clip 18/20, step 3/3 payload config 8/9 qd_protobuf gzip
+clip 18/20, step 3/3 payload config 9/9 qd_protobuf brotli
+clip 19/20, step 1/3 jitter (970 triples)
+clip 19/20, step 2/3 rigidity
+clip 19/20, step 3/3 payload config 1/9 json none
+clip 19/20, step 3/3 payload config 2/9 json gzip
+clip 19/20, step 3/3 payload config 3/9 json brotli
+clip 19/20, step 3/3 payload config 4/9 protobuf none
+clip 19/20, step 3/3 payload config 5/9 protobuf gzip
+clip 19/20, step 3/3 payload config 6/9 protobuf brotli
+clip 19/20, step 3/3 payload config 7/9 qd_protobuf none
+clip 19/20, step 3/3 payload config 8/9 qd_protobuf gzip
+clip 19/20, step 3/3 payload config 9/9 qd_protobuf brotli
+clip 20/20, step 1/3 jitter (1630 triples)
+clip 20/20, step 2/3 rigidity
+clip 20/20, step 3/3 payload config 1/9 json none
+clip 20/20, step 3/3 payload config 2/9 json gzip
+clip 20/20, step 3/3 payload config 3/9 json brotli
+clip 20/20, step 3/3 payload config 4/9 protobuf none
+clip 20/20, step 3/3 payload config 5/9 protobuf gzip
+clip 20/20, step 3/3 payload config 6/9 protobuf brotli
+clip 20/20, step 3/3 payload config 7/9 qd_protobuf none
+clip 20/20, step 3/3 payload config 8/9 qd_protobuf gzip
+clip 20/20, step 3/3 payload config 9/9 qd_protobuf brotli
+done -> results/revision_r1/expB_summary.csv

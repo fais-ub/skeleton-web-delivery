@@ -1,0 +1,37 @@
+// Used by the browser benchmark (protobufjs). src/pb_schema.py builds the same schema
+// in Python; tests/test_pipeline.py checks that they match.
+
+syntax = "proto3";
+
+package skeletonbench;
+
+message Frame {
+  uint32 frame_id = 1;
+  uint32 timestamp_ms = 2;
+  bool detected = 3;
+  // 33 landmarks x (x, y, z, visibility), landmark-major
+  repeated float landmarks = 4;
+}
+
+message Sequence {
+  string sequence_id = 1;
+  float fps = 2;
+  uint32 landmark_count = 3;
+  uint32 attribute_count = 4;
+  repeated Frame frames = 5;
+}
+
+// Fixed-point quantization with inter-frame deltas; max error step/2 per value.
+message QuantizedSequence {
+  string sequence_id = 1;
+  float fps = 2;
+  uint32 landmark_count = 3;
+  uint32 attribute_count = 4;
+  double coord_step = 5;
+  double visibility_step = 6;
+  repeated uint32 frame_id = 7;
+  repeated uint32 timestamp_ms = 8;
+  repeated bool detected = 9;
+  // deltas[0..K) = Q[0]; deltas[iK..(i+1)K) = Q[i] - Q[i-1]
+  repeated sint32 deltas = 10;
+}

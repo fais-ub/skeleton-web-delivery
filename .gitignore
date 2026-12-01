@@ -1,0 +1,65 @@
+# --- environments / caches ---
+.venv/
+venv/
+__pycache__/
+*.pyc
+node_modules/
+.pytest_cache/
+
+# --- never share source videos or archives ---
+*.mp4
+*.MP4
+*.mov
+*.MOV
+*.avi
+*.zip
+dataset/
+
+# --- skeleton sequences and payloads (available on request only) ---
+data/
+*.npz
+*.npy
+*.pb
+*.bin
+*.parquet
+
+# --- third-party model weights (downloaded at runtime) ---
+models/
+*.task
+
+# --- results: ignore everything, then allow code and small summary tables ---
+results/**/*.*
+!results/*.sh
+!results/dataset_characteristics*.csv
+!results/**/summary_*.csv
+!results/**/stats_*.csv
+!results/**/environment.json
+!results/**/browser_environment.json
+!results/revision_r1/*.py
+!results/revision_r1/*.mjs
+!results/revision_r1/*.sh
+!results/revision_r1/exp?_summary.csv
+!results/revision_r1/expC_browser_environment_fbmc.json
+# raw per-run timings, sizes, verification and per-clip tables (all < 1 MB, non-identifying)
+!results/**/*_timings_raw.csv
+!results/**/sizes.csv
+!results/**/*verification.csv
+!results/revision_r1/*per_clip*.csv
+!results/revision_r1/expA_log.txt
+!results/revision_r1/expB_log.txt
+
+# --- secrets ---
+.env
+*.pem
+*.key
+*.jks
+*keystore*
+
+# --- Ookla / Natural Earth inputs ---
+*.geojson
+
+# local working notes
+README_id.md
+
+# backup of the previous git history
+.git_old_backup/

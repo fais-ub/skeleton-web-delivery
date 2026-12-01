@@ -1,0 +1,26 @@
+{
+  "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+  "platform": "Linux-6.6.114.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+  "machine": "x86_64",
+  "cpu": "AMD Ryzen 7 6800H with Radeon Graphics",
+  "packages": {
+    "numpy": "2.2.6",
+    "protobuf": "7.36.2",
+    "brotli": "1.2.0",
+    "scipy": "1.15.3",
+    "pandas": "2.3.3",
+    "mediapipe": "1.1.0",
+    "opencv-python": "5.0.0.93"
+  },
+  "protobuf_backend": "upb",
+  "mem_total": "7712836 kB",
+  "config": {
+    "CANONICAL_DECIMALS": 6,
+    "COORD_STEP": 0.0001,
+    "VISIBILITY_STEP": 0.0001,
+    "GZIP_LEVEL": 9,
+    "BROTLI_QUALITY": 11,
+    "WARMUP_RUNS": 3,
+    "MEASURED_RUNS": 30
+  }
+}

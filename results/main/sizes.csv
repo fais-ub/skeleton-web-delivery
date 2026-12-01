@@ -1,0 +1,181 @@
+sequence_id,frames,representation,compression,serialized_bytes,payload_bytes,bytes_per_frame,compression_ratio,reduction_vs_json_pct,file
+Ragam 1_a_Sirig,1128,json,none,1469200,1469200,1302.482,1.0,0.0,Ragam 1_a_Sirig/Ragam 1_a_Sirig.json
+Ragam 1_a_Sirig,1128,json,gzip,1469200,506504,449.028,2.9007,65.525,Ragam 1_a_Sirig/Ragam 1_a_Sirig.json.gz
+Ragam 1_a_Sirig,1128,json,brotli,1469200,332380,294.663,4.4202,77.377,Ragam 1_a_Sirig/Ragam 1_a_Sirig.json.br
+Ragam 1_a_Sirig,1128,protobuf,none,611984,611984,542.539,1.0,58.346,Ragam 1_a_Sirig/Ragam 1_a_Sirig.pb
+Ragam 1_a_Sirig,1128,protobuf,gzip,611984,530336,470.156,1.154,63.903,Ragam 1_a_Sirig/Ragam 1_a_Sirig.pb.gz
+Ragam 1_a_Sirig,1128,protobuf,brotli,611984,460988,408.677,1.3275,68.623,Ragam 1_a_Sirig/Ragam 1_a_Sirig.pb.br
+Ragam 1_a_Sirig,1128,qd_protobuf,none,183035,183035,162.265,1.0,87.542,Ragam 1_a_Sirig/Ragam 1_a_Sirig.qd.pb
+Ragam 1_a_Sirig,1128,qd_protobuf,gzip,183035,142047,125.928,1.2886,90.332,Ragam 1_a_Sirig/Ragam 1_a_Sirig.qd.pb.gz
+Ragam 1_a_Sirig,1128,qd_protobuf,brotli,183035,125745,111.476,1.4556,91.441,Ragam 1_a_Sirig/Ragam 1_a_Sirig.qd.pb.br
+Ragam 1_b_Singget,516,json,none,674007,674007,1306.215,1.0,0.0,Ragam 1_b_Singget/Ragam 1_b_Singget.json
+Ragam 1_b_Singget,516,json,gzip,674007,234422,454.306,2.8752,65.22,Ragam 1_b_Singget/Ragam 1_b_Singget.json.gz
+Ragam 1_b_Singget,516,json,brotli,674007,155264,300.899,4.341,76.964,Ragam 1_b_Singget/Ragam 1_b_Singget.json.br
+Ragam 1_b_Singget,516,protobuf,none,279670,279670,541.996,1.0,58.506,Ragam 1_b_Singget/Ragam 1_b_Singget.pb
+Ragam 1_b_Singget,516,protobuf,gzip,279670,242658,470.267,1.1525,63.998,Ragam 1_b_Singget/Ragam 1_b_Singget.pb.gz
+Ragam 1_b_Singget,516,protobuf,brotli,279670,214564,415.822,1.3034,68.166,Ragam 1_b_Singget/Ragam 1_b_Singget.pb.br
+Ragam 1_b_Singget,516,qd_protobuf,none,85793,85793,166.266,1.0,87.271,Ragam 1_b_Singget/Ragam 1_b_Singget.qd.pb
+Ragam 1_b_Singget,516,qd_protobuf,gzip,85793,68682,133.105,1.2491,89.81,Ragam 1_b_Singget/Ragam 1_b_Singget.qd.pb.gz
+Ragam 1_b_Singget,516,qd_protobuf,brotli,85793,61511,119.207,1.3948,90.874,Ragam 1_b_Singget/Ragam 1_b_Singget.qd.pb.br
+Ragam 1_c_Pentangan_Singget,1128,json,none,1474779,1474779,1307.428,1.0,0.0,Ragam 1_c_Pentangan_Singget/Ragam 1_c_Pentangan_Singget.json
+Ragam 1_c_Pentangan_Singget,1128,json,gzip,1474779,527749,467.863,2.7945,64.215,Ragam 1_c_Pentangan_Singget/Ragam 1_c_Pentangan_Singget.json.gz
+Ragam 1_c_Pentangan_Singget,1128,json,brotli,1474779,359893,319.054,4.0978,75.597,Ragam 1_c_Pentangan_Singget/Ragam 1_c_Pentangan_Singget.json.br
+Ragam 1_c_Pentangan_Singget,1128,protobuf,none,611996,611996,542.55,1.0,58.503,Ragam 1_c_Pentangan_Singget/Ragam 1_c_Pentangan_Singget.pb
+Ragam 1_c_Pentangan_Singget,1128,protobuf,gzip,611996,543917,482.196,1.1252,63.119,Ragam 1_c_Pentangan_Singget/Ragam 1_c_Pentangan_Singget.pb.gz
+Ragam 1_c_Pentangan_Singget,1128,protobuf,brotli,611996,494970,438.803,1.2364,66.438,Ragam 1_c_Pentangan_Singget/Ragam 1_c_Pentangan_Singget.pb.br
+Ragam 1_c_Pentangan_Singget,1128,qd_protobuf,none,198004,198004,175.535,1.0,86.574,Ragam 1_c_Pentangan_Singget/Ragam 1_c_Pentangan_Singget.qd.pb
+Ragam 1_c_Pentangan_Singget,1128,qd_protobuf,gzip,198004,165706,146.902,1.1949,88.764,Ragam 1_c_Pentangan_Singget/Ragam 1_c_Pentangan_Singget.qd.pb.gz
+Ragam 1_c_Pentangan_Singget,1128,qd_protobuf,brotli,198004,148274,131.449,1.3354,89.946,Ragam 1_c_Pentangan_Singget/Ragam 1_c_Pentangan_Singget.qd.pb.br
+Ragam 1_d_Ngrayung Koncer_Singget,1068,json,none,1394351,1394351,1305.572,1.0,0.0,Ragam 1_d_Ngrayung Koncer_Singget/Ragam 1_d_Ngrayung Koncer_Singget.json
+Ragam 1_d_Ngrayung Koncer_Singget,1068,json,gzip,1394351,497930,466.227,2.8003,64.289,Ragam 1_d_Ngrayung Koncer_Singget/Ragam 1_d_Ngrayung Koncer_Singget.json.gz
+Ragam 1_d_Ngrayung Koncer_Singget,1068,json,brotli,1394351,344849,322.892,4.0434,75.268,Ragam 1_d_Ngrayung Koncer_Singget/Ragam 1_d_Ngrayung Koncer_Singget.json.br
+Ragam 1_d_Ngrayung Koncer_Singget,1068,protobuf,none,579422,579422,542.53,1.0,58.445,Ragam 1_d_Ngrayung Koncer_Singget/Ragam 1_d_Ngrayung Koncer_Singget.pb
+Ragam 1_d_Ngrayung Koncer_Singget,1068,protobuf,gzip,579422,509404,476.97,1.1375,63.467,Ragam 1_d_Ngrayung Koncer_Singget/Ragam 1_d_Ngrayung Koncer_Singget.pb.gz
+Ragam 1_d_Ngrayung Koncer_Singget,1068,protobuf,brotli,579422,467389,437.63,1.2397,66.48,Ragam 1_d_Ngrayung Koncer_Singget/Ragam 1_d_Ngrayung Koncer_Singget.pb.br
+Ragam 1_d_Ngrayung Koncer_Singget,1068,qd_protobuf,none,194867,194867,182.46,1.0,86.025,Ragam 1_d_Ngrayung Koncer_Singget/Ragam 1_d_Ngrayung Koncer_Singget.qd.pb
+Ragam 1_d_Ngrayung Koncer_Singget,1068,qd_protobuf,gzip,194867,163065,152.683,1.195,88.305,Ragam 1_d_Ngrayung Koncer_Singget/Ragam 1_d_Ngrayung Koncer_Singget.qd.pb.gz
+Ragam 1_d_Ngrayung Koncer_Singget,1068,qd_protobuf,brotli,194867,144913,135.686,1.3447,89.607,Ragam 1_d_Ngrayung Koncer_Singget/Ragam 1_d_Ngrayung Koncer_Singget.qd.pb.br
+Ragam 1_e_Tumpang Tali_Singget,1104,json,none,1446802,1446802,1310.509,1.0,0.0,Ragam 1_e_Tumpang Tali_Singget/Ragam 1_e_Tumpang Tali_Singget.json
+Ragam 1_e_Tumpang Tali_Singget,1104,json,gzip,1446802,516434,467.784,2.8015,64.305,Ragam 1_e_Tumpang Tali_Singget/Ragam 1_e_Tumpang Tali_Singget.json.gz
+Ragam 1_e_Tumpang Tali_Singget,1104,json,brotli,1446802,357872,324.159,4.0428,75.265,Ragam 1_e_Tumpang Tali_Singget/Ragam 1_e_Tumpang Tali_Singget.json.br
+Ragam 1_e_Tumpang Tali_Singget,1104,protobuf,none,598967,598967,542.543,1.0,58.601,Ragam 1_e_Tumpang Tali_Singget/Ragam 1_e_Tumpang Tali_Singget.pb
+Ragam 1_e_Tumpang Tali_Singget,1104,protobuf,gzip,598967,529626,479.734,1.1309,63.393,Ragam 1_e_Tumpang Tali_Singget/Ragam 1_e_Tumpang Tali_Singget.pb.gz
+Ragam 1_e_Tumpang Tali_Singget,1104,protobuf,brotli,598967,487813,441.86,1.2279,66.283,Ragam 1_e_Tumpang Tali_Singget/Ragam 1_e_Tumpang Tali_Singget.pb.br
+Ragam 1_e_Tumpang Tali_Singget,1104,qd_protobuf,none,201912,201912,182.891,1.0,86.044,Ragam 1_e_Tumpang Tali_Singget/Ragam 1_e_Tumpang Tali_Singget.qd.pb
+Ragam 1_e_Tumpang Tali_Singget,1104,qd_protobuf,gzip,201912,168757,152.86,1.1965,88.336,Ragam 1_e_Tumpang Tali_Singget/Ragam 1_e_Tumpang Tali_Singget.qd.pb.gz
+Ragam 1_e_Tumpang Tali_Singget,1104,qd_protobuf,brotli,201912,149767,135.659,1.3482,89.648,Ragam 1_e_Tumpang Tali_Singget/Ragam 1_e_Tumpang Tali_Singget.qd.pb.br
+Ragam 1_f_Sagah_Singget,1020,json,none,1341346,1341346,1315.045,1.0,0.0,Ragam 1_f_Sagah_Singget/Ragam 1_f_Sagah_Singget.json
+Ragam 1_f_Sagah_Singget,1020,json,gzip,1341346,473862,464.571,2.8307,64.673,Ragam 1_f_Sagah_Singget/Ragam 1_f_Sagah_Singget.json.gz
+Ragam 1_f_Sagah_Singget,1020,json,brotli,1341346,326758,320.351,4.105,75.64,Ragam 1_f_Sagah_Singget/Ragam 1_f_Sagah_Singget.json.br
+Ragam 1_f_Sagah_Singget,1020,protobuf,none,553348,553348,542.498,1.0,58.747,Ragam 1_f_Sagah_Singget/Ragam 1_f_Sagah_Singget.pb
+Ragam 1_f_Sagah_Singget,1020,protobuf,gzip,553348,484002,474.512,1.1433,63.917,Ragam 1_f_Sagah_Singget/Ragam 1_f_Sagah_Singget.pb.gz
+Ragam 1_f_Sagah_Singget,1020,protobuf,brotli,553348,443705,435.005,1.2471,66.921,Ragam 1_f_Sagah_Singget/Ragam 1_f_Sagah_Singget.pb.br
+Ragam 1_f_Sagah_Singget,1020,qd_protobuf,none,183797,183797,180.193,1.0,86.298,Ragam 1_f_Sagah_Singget/Ragam 1_f_Sagah_Singget.qd.pb
+Ragam 1_f_Sagah_Singget,1020,qd_protobuf,gzip,183797,153473,150.464,1.1976,88.558,Ragam 1_f_Sagah_Singget/Ragam 1_f_Sagah_Singget.qd.pb.gz
+Ragam 1_f_Sagah_Singget,1020,qd_protobuf,brotli,183797,136265,133.593,1.3488,89.841,Ragam 1_f_Sagah_Singget/Ragam 1_f_Sagah_Singget.qd.pb.br
+Ragam 1_g_Sirig_Singget,972,json,none,1267481,1267481,1303.993,1.0,0.0,Ragam 1_g_Sirig_Singget/Ragam 1_g_Sirig_Singget.json
+Ragam 1_g_Sirig_Singget,972,json,gzip,1267481,450596,463.576,2.8129,64.449,Ragam 1_g_Sirig_Singget/Ragam 1_g_Sirig_Singget.json.gz
+Ragam 1_g_Sirig_Singget,972,json,brotli,1267481,309534,318.451,4.0948,75.579,Ragam 1_g_Sirig_Singget/Ragam 1_g_Sirig_Singget.json.br
+Ragam 1_g_Sirig_Singget,972,protobuf,none,527284,527284,542.473,1.0,58.399,Ragam 1_g_Sirig_Singget/Ragam 1_g_Sirig_Singget.pb
+Ragam 1_g_Sirig_Singget,972,protobuf,gzip,527284,463561,476.915,1.1375,63.427,Ragam 1_g_Sirig_Singget/Ragam 1_g_Sirig_Singget.pb.gz
+Ragam 1_g_Sirig_Singget,972,protobuf,brotli,527284,423307,435.501,1.2456,66.602,Ragam 1_g_Sirig_Singget/Ragam 1_g_Sirig_Singget.pb.br
+Ragam 1_g_Sirig_Singget,972,qd_protobuf,none,173095,173095,178.081,1.0,86.343,Ragam 1_g_Sirig_Singget/Ragam 1_g_Sirig_Singget.qd.pb
+Ragam 1_g_Sirig_Singget,972,qd_protobuf,gzip,173095,143953,148.1,1.2024,88.643,Ragam 1_g_Sirig_Singget/Ragam 1_g_Sirig_Singget.qd.pb.gz
+Ragam 1_g_Sirig_Singget,972,qd_protobuf,brotli,173095,128815,132.526,1.3437,89.837,Ragam 1_g_Sirig_Singget/Ragam 1_g_Sirig_Singget.qd.pb.br
+Ragam 2_a_Seblak Sampur,660,json,none,864182,864182,1309.367,1.0,0.0,Ragam 2_a_Seblak Sampur/Ragam 2_a_Seblak Sampur.json
+Ragam 2_a_Seblak Sampur,660,json,gzip,864182,301644,457.036,2.8649,65.095,Ragam 2_a_Seblak Sampur/Ragam 2_a_Seblak Sampur.json.gz
+Ragam 2_a_Seblak Sampur,660,json,brotli,864182,202449,306.741,4.2686,76.573,Ragam 2_a_Seblak Sampur/Ragam 2_a_Seblak Sampur.json.br
+Ragam 2_a_Seblak Sampur,660,protobuf,none,357868,357868,542.224,1.0,58.589,Ragam 2_a_Seblak Sampur/Ragam 2_a_Seblak Sampur.pb
+Ragam 2_a_Seblak Sampur,660,protobuf,gzip,357868,311295,471.659,1.1496,63.978,Ragam 2_a_Seblak Sampur/Ragam 2_a_Seblak Sampur.pb.gz
+Ragam 2_a_Seblak Sampur,660,protobuf,brotli,357868,275463,417.368,1.2992,68.124,Ragam 2_a_Seblak Sampur/Ragam 2_a_Seblak Sampur.pb.br
+Ragam 2_a_Seblak Sampur,660,qd_protobuf,none,112518,112518,170.482,1.0,86.98,Ragam 2_a_Seblak Sampur/Ragam 2_a_Seblak Sampur.qd.pb
+Ragam 2_a_Seblak Sampur,660,qd_protobuf,gzip,112518,91334,138.385,1.2319,89.431,Ragam 2_a_Seblak Sampur/Ragam 2_a_Seblak Sampur.qd.pb.gz
+Ragam 2_a_Seblak Sampur,660,qd_protobuf,brotli,112518,82066,124.342,1.3711,90.504,Ragam 2_a_Seblak Sampur/Ragam 2_a_Seblak Sampur.qd.pb.br
+Ragam 2_b_Tumpang Tali,696,json,none,916452,916452,1316.741,1.0,0.0,Ragam 2_b_Tumpang Tali/Ragam 2_b_Tumpang Tali.json
+Ragam 2_b_Tumpang Tali,696,json,gzip,916452,324550,466.307,2.8238,64.586,Ragam 2_b_Tumpang Tali/Ragam 2_b_Tumpang Tali.json.gz
+Ragam 2_b_Tumpang Tali,696,json,brotli,916452,226942,326.066,4.0383,75.237,Ragam 2_b_Tumpang Tali/Ragam 2_b_Tumpang Tali.json.br
+Ragam 2_b_Tumpang Tali,696,protobuf,none,377415,377415,542.263,1.0,58.818,Ragam 2_b_Tumpang Tali/Ragam 2_b_Tumpang Tali.pb
+Ragam 2_b_Tumpang Tali,696,protobuf,gzip,377415,333104,478.598,1.133,63.653,Ragam 2_b_Tumpang Tali/Ragam 2_b_Tumpang Tali.pb.gz
+Ragam 2_b_Tumpang Tali,696,protobuf,brotli,377415,305005,438.226,1.2374,66.719,Ragam 2_b_Tumpang Tali/Ragam 2_b_Tumpang Tali.pb.br
+Ragam 2_b_Tumpang Tali,696,qd_protobuf,none,128766,128766,185.009,1.0,85.95,Ragam 2_b_Tumpang Tali/Ragam 2_b_Tumpang Tali.qd.pb
+Ragam 2_b_Tumpang Tali,696,qd_protobuf,gzip,128766,107211,154.039,1.2011,88.302,Ragam 2_b_Tumpang Tali/Ragam 2_b_Tumpang Tali.qd.pb.gz
+Ragam 2_b_Tumpang Tali,696,qd_protobuf,brotli,128766,95802,137.647,1.3441,89.546,Ragam 2_b_Tumpang Tali/Ragam 2_b_Tumpang Tali.qd.pb.br
+Ragam 2_c_Ogekan_Singget,468,json,none,613474,613474,1310.842,1.0,0.0,Ragam 2_c_Ogekan_Singget/Ragam 2_c_Ogekan_Singget.json
+Ragam 2_c_Ogekan_Singget,468,json,gzip,613474,215643,460.776,2.8449,64.849,Ragam 2_c_Ogekan_Singget/Ragam 2_c_Ogekan_Singget.json.gz
+Ragam 2_c_Ogekan_Singget,468,json,brotli,613474,149219,318.844,4.1112,75.676,Ragam 2_c_Ogekan_Singget/Ragam 2_c_Ogekan_Singget.json.br
+Ragam 2_c_Ogekan_Singget,468,protobuf,none,253613,253613,541.908,1.0,58.66,Ragam 2_c_Ogekan_Singget/Ragam 2_c_Ogekan_Singget.pb
+Ragam 2_c_Ogekan_Singget,468,protobuf,gzip,253613,222048,474.462,1.1422,63.805,Ragam 2_c_Ogekan_Singget/Ragam 2_c_Ogekan_Singget.pb.gz
+Ragam 2_c_Ogekan_Singget,468,protobuf,brotli,253613,200736,428.923,1.2634,67.279,Ragam 2_c_Ogekan_Singget/Ragam 2_c_Ogekan_Singget.pb.br
+Ragam 2_c_Ogekan_Singget,468,qd_protobuf,none,84710,84710,181.004,1.0,86.192,Ragam 2_c_Ogekan_Singget/Ragam 2_c_Ogekan_Singget.qd.pb
+Ragam 2_c_Ogekan_Singget,468,qd_protobuf,gzip,84710,70115,149.818,1.2082,88.571,Ragam 2_c_Ogekan_Singget/Ragam 2_c_Ogekan_Singget.qd.pb.gz
+Ragam 2_c_Ogekan_Singget,468,qd_protobuf,brotli,84710,62852,134.299,1.3478,89.755,Ragam 2_c_Ogekan_Singget/Ragam 2_c_Ogekan_Singget.qd.pb.br
+Ragam 2_d_Ceklekan_Ngelit Ulap-ulap_Munyer Puser Seblak Sampur_Ogekan_Singget,1344,json,none,1751955,1751955,1303.538,1.0,0.0,Ragam 2_d_Ceklekan_Ngelit Ulap-ulap_Munyer Puser Seblak Sampur_Ogekan_Singget/Ragam 2_d_Ceklekan_Ngelit Ulap-ulap_Munyer Puser Seblak Sampur_Ogekan_Singget.json
+Ragam 2_d_Ceklekan_Ngelit Ulap-ulap_Munyer Puser Seblak Sampur_Ogekan_Singget,1344,json,gzip,1751955,630365,469.022,2.7793,64.019,Ragam 2_d_Ceklekan_Ngelit Ulap-ulap_Munyer Puser Seblak Sampur_Ogekan_Singget/Ragam 2_d_Ceklekan_Ngelit Ulap-ulap_Munyer Puser Seblak Sampur_Ogekan_Singget.json.gz
+Ragam 2_d_Ceklekan_Ngelit Ulap-ulap_Munyer Puser Seblak Sampur_Ogekan_Singget,1344,json,brotli,1751955,445887,331.761,3.9291,74.549,Ragam 2_d_Ceklekan_Ngelit Ulap-ulap_Munyer Puser Seblak Sampur_Ogekan_Singget/Ragam 2_d_Ceklekan_Ngelit Ulap-ulap_Munyer Puser Seblak Sampur_Ogekan_Singget.json.br
+Ragam 2_d_Ceklekan_Ngelit Ulap-ulap_Munyer Puser Seblak Sampur_Ogekan_Singget,1344,protobuf,none,729334,729334,542.659,1.0,58.37,Ragam 2_d_Ceklekan_Ngelit Ulap-ulap_Munyer Puser Seblak Sampur_Ogekan_Singget/Ragam 2_d_Ceklekan_Ngelit Ulap-ulap_Munyer Puser Seblak Sampur_Ogekan_Singget.pb
+Ragam 2_d_Ceklekan_Ngelit Ulap-ulap_Munyer Puser Seblak Sampur_Ogekan_Singget,1344,protobuf,gzip,729334,646601,481.102,1.128,63.093,Ragam 2_d_Ceklekan_Ngelit Ulap-ulap_Munyer Puser Seblak Sampur_Ogekan_Singget/Ragam 2_d_Ceklekan_Ngelit Ulap-ulap_Munyer Puser Seblak Sampur_Ogekan_Singget.pb.gz
+Ragam 2_d_Ceklekan_Ngelit Ulap-ulap_Munyer Puser Seblak Sampur_Ogekan_Singget,1344,protobuf,brotli,729334,599106,445.763,1.2174,65.804,Ragam 2_d_Ceklekan_Ngelit Ulap-ulap_Munyer Puser Seblak Sampur_Ogekan_Singget/Ragam 2_d_Ceklekan_Ngelit Ulap-ulap_Munyer Puser Seblak Sampur_Ogekan_Singget.pb.br
+Ragam 2_d_Ceklekan_Ngelit Ulap-ulap_Munyer Puser Seblak Sampur_Ogekan_Singget,1344,qd_protobuf,none,254842,254842,189.615,1.0,85.454,Ragam 2_d_Ceklekan_Ngelit Ulap-ulap_Munyer Puser Seblak Sampur_Ogekan_Singget/Ragam 2_d_Ceklekan_Ngelit Ulap-ulap_Munyer Puser Seblak Sampur_Ogekan_Singget.qd.pb
+Ragam 2_d_Ceklekan_Ngelit Ulap-ulap_Munyer Puser Seblak Sampur_Ogekan_Singget,1344,qd_protobuf,gzip,254842,214982,159.957,1.1854,87.729,Ragam 2_d_Ceklekan_Ngelit Ulap-ulap_Munyer Puser Seblak Sampur_Ogekan_Singget/Ragam 2_d_Ceklekan_Ngelit Ulap-ulap_Munyer Puser Seblak Sampur_Ogekan_Singget.qd.pb.gz
+Ragam 2_d_Ceklekan_Ngelit Ulap-ulap_Munyer Puser Seblak Sampur_Ogekan_Singget,1344,qd_protobuf,brotli,254842,191111,142.196,1.3335,89.092,Ragam 2_d_Ceklekan_Ngelit Ulap-ulap_Munyer Puser Seblak Sampur_Ogekan_Singget/Ragam 2_d_Ceklekan_Ngelit Ulap-ulap_Munyer Puser Seblak Sampur_Ogekan_Singget.qd.pb.br
+Ragam 2_e_Ceklekan Rangkep_Singget,1272,json,none,1665760,1665760,1309.56,1.0,0.0,Ragam 2_e_Ceklekan Rangkep_Singget/Ragam 2_e_Ceklekan Rangkep_Singget.json
+Ragam 2_e_Ceklekan Rangkep_Singget,1272,json,gzip,1665760,590179,463.977,2.8225,64.57,Ragam 2_e_Ceklekan Rangkep_Singget/Ragam 2_e_Ceklekan Rangkep_Singget.json.gz
+Ragam 2_e_Ceklekan Rangkep_Singget,1272,json,brotli,1665760,407821,320.614,4.0845,75.517,Ragam 2_e_Ceklekan Rangkep_Singget/Ragam 2_e_Ceklekan Rangkep_Singget.json.br
+Ragam 2_e_Ceklekan Rangkep_Singget,1272,protobuf,none,690195,690195,542.606,1.0,58.566,Ragam 2_e_Ceklekan Rangkep_Singget/Ragam 2_e_Ceklekan Rangkep_Singget.pb
+Ragam 2_e_Ceklekan Rangkep_Singget,1272,protobuf,gzip,690195,604424,475.176,1.1419,63.715,Ragam 2_e_Ceklekan Rangkep_Singget/Ragam 2_e_Ceklekan Rangkep_Singget.pb.gz
+Ragam 2_e_Ceklekan Rangkep_Singget,1272,protobuf,brotli,690195,553411,435.072,1.2472,66.777,Ragam 2_e_Ceklekan Rangkep_Singget/Ragam 2_e_Ceklekan Rangkep_Singget.pb.br
+Ragam 2_e_Ceklekan Rangkep_Singget,1272,qd_protobuf,none,229498,229498,180.423,1.0,86.223,Ragam 2_e_Ceklekan Rangkep_Singget/Ragam 2_e_Ceklekan Rangkep_Singget.qd.pb
+Ragam 2_e_Ceklekan Rangkep_Singget,1272,qd_protobuf,gzip,229498,192243,151.134,1.1938,88.459,Ragam 2_e_Ceklekan Rangkep_Singget/Ragam 2_e_Ceklekan Rangkep_Singget.qd.pb.gz
+Ragam 2_e_Ceklekan Rangkep_Singget,1272,qd_protobuf,brotli,229498,171777,135.045,1.336,89.688,Ragam 2_e_Ceklekan Rangkep_Singget/Ragam 2_e_Ceklekan Rangkep_Singget.qd.pb.br
+Ragam 2_f_Ceklekan_Ogekan_Singget Kebyok Sampur_Gejug Lembean,1776,json,none,2318569,2318569,1305.501,1.0,0.0,Ragam 2_f_Ceklekan_Ogekan_Singget Kebyok Sampur_Gejug Lembean/Ragam 2_f_Ceklekan_Ogekan_Singget Kebyok Sampur_Gejug Lembean.json
+Ragam 2_f_Ceklekan_Ogekan_Singget Kebyok Sampur_Gejug Lembean,1776,json,gzip,2318569,829540,467.083,2.795,64.222,Ragam 2_f_Ceklekan_Ogekan_Singget Kebyok Sampur_Gejug Lembean/Ragam 2_f_Ceklekan_Ogekan_Singget Kebyok Sampur_Gejug Lembean.json.gz
+Ragam 2_f_Ceklekan_Ogekan_Singget Kebyok Sampur_Gejug Lembean,1776,json,brotli,2318569,570665,321.32,4.0629,75.387,Ragam 2_f_Ceklekan_Ogekan_Singget Kebyok Sampur_Gejug Lembean/Ragam 2_f_Ceklekan_Ogekan_Singget Kebyok Sampur_Gejug Lembean.json.br
+Ragam 2_f_Ceklekan_Ogekan_Singget Kebyok Sampur_Gejug Lembean,1776,protobuf,none,963894,963894,542.733,1.0,58.427,Ragam 2_f_Ceklekan_Ogekan_Singget Kebyok Sampur_Gejug Lembean/Ragam 2_f_Ceklekan_Ogekan_Singget Kebyok Sampur_Gejug Lembean.pb
+Ragam 2_f_Ceklekan_Ogekan_Singget Kebyok Sampur_Gejug Lembean,1776,protobuf,gzip,963894,850333,478.791,1.1335,63.325,Ragam 2_f_Ceklekan_Ogekan_Singget Kebyok Sampur_Gejug Lembean/Ragam 2_f_Ceklekan_Ogekan_Singget Kebyok Sampur_Gejug Lembean.pb.gz
+Ragam 2_f_Ceklekan_Ogekan_Singget Kebyok Sampur_Gejug Lembean,1776,protobuf,brotli,963894,779388,438.845,1.2367,66.385,Ragam 2_f_Ceklekan_Ogekan_Singget Kebyok Sampur_Gejug Lembean/Ragam 2_f_Ceklekan_Ogekan_Singget Kebyok Sampur_Gejug Lembean.pb.br
+Ragam 2_f_Ceklekan_Ogekan_Singget Kebyok Sampur_Gejug Lembean,1776,qd_protobuf,none,319885,319885,180.115,1.0,86.203,Ragam 2_f_Ceklekan_Ogekan_Singget Kebyok Sampur_Gejug Lembean/Ragam 2_f_Ceklekan_Ogekan_Singget Kebyok Sampur_Gejug Lembean.qd.pb
+Ragam 2_f_Ceklekan_Ogekan_Singget Kebyok Sampur_Gejug Lembean,1776,qd_protobuf,gzip,319885,268359,151.103,1.192,88.426,Ragam 2_f_Ceklekan_Ogekan_Singget Kebyok Sampur_Gejug Lembean/Ragam 2_f_Ceklekan_Ogekan_Singget Kebyok Sampur_Gejug Lembean.qd.pb.gz
+Ragam 2_f_Ceklekan_Ogekan_Singget Kebyok Sampur_Gejug Lembean,1776,qd_protobuf,brotli,319885,239447,134.824,1.3359,89.673,Ragam 2_f_Ceklekan_Ogekan_Singget Kebyok Sampur_Gejug Lembean/Ragam 2_f_Ceklekan_Ogekan_Singget Kebyok Sampur_Gejug Lembean.qd.pb.br
+Ragam 2_g_Laku Jinjit Egol Nyiji_Singget,1368,json,none,1796052,1796052,1312.904,1.0,0.0,Ragam 2_g_Laku Jinjit Egol Nyiji_Singget/Ragam 2_g_Laku Jinjit Egol Nyiji_Singget.json
+Ragam 2_g_Laku Jinjit Egol Nyiji_Singget,1368,json,gzip,1796052,632153,462.1,2.8412,64.803,Ragam 2_g_Laku Jinjit Egol Nyiji_Singget/Ragam 2_g_Laku Jinjit Egol Nyiji_Singget.json.gz
+Ragam 2_g_Laku Jinjit Egol Nyiji_Singget,1368,json,brotli,1796052,425531,311.061,4.2207,76.307,Ragam 2_g_Laku Jinjit Egol Nyiji_Singget/Ragam 2_g_Laku Jinjit Egol Nyiji_Singget.json.br
+Ragam 2_g_Laku Jinjit Egol Nyiji_Singget,1368,protobuf,none,742329,742329,542.638,1.0,58.669,Ragam 2_g_Laku Jinjit Egol Nyiji_Singget/Ragam 2_g_Laku Jinjit Egol Nyiji_Singget.pb
+Ragam 2_g_Laku Jinjit Egol Nyiji_Singget,1368,protobuf,gzip,742329,647700,473.465,1.1461,63.938,Ragam 2_g_Laku Jinjit Egol Nyiji_Singget/Ragam 2_g_Laku Jinjit Egol Nyiji_Singget.pb.gz
+Ragam 2_g_Laku Jinjit Egol Nyiji_Singget,1368,protobuf,brotli,742329,582478,425.788,1.2744,67.569,Ragam 2_g_Laku Jinjit Egol Nyiji_Singget/Ragam 2_g_Laku Jinjit Egol Nyiji_Singget.pb.br
+Ragam 2_g_Laku Jinjit Egol Nyiji_Singget,1368,qd_protobuf,none,233708,233708,170.839,1.0,86.988,Ragam 2_g_Laku Jinjit Egol Nyiji_Singget/Ragam 2_g_Laku Jinjit Egol Nyiji_Singget.qd.pb
+Ragam 2_g_Laku Jinjit Egol Nyiji_Singget,1368,qd_protobuf,gzip,233708,191832,140.228,1.2183,89.319,Ragam 2_g_Laku Jinjit Egol Nyiji_Singget/Ragam 2_g_Laku Jinjit Egol Nyiji_Singget.qd.pb.gz
+Ragam 2_g_Laku Jinjit Egol Nyiji_Singget,1368,qd_protobuf,brotli,233708,171425,125.311,1.3633,90.455,Ragam 2_g_Laku Jinjit Egol Nyiji_Singget/Ragam 2_g_Laku Jinjit Egol Nyiji_Singget.qd.pb.br
+Ragam 2_h_Sirig_Singget,972,json,none,1264936,1264936,1301.374,1.0,0.0,Ragam 2_h_Sirig_Singget/Ragam 2_h_Sirig_Singget.json
+Ragam 2_h_Sirig_Singget,972,json,gzip,1264936,447940,460.844,2.8239,64.588,Ragam 2_h_Sirig_Singget/Ragam 2_h_Sirig_Singget.json.gz
+Ragam 2_h_Sirig_Singget,972,json,brotli,1264936,306306,315.13,4.1296,75.785,Ragam 2_h_Sirig_Singget/Ragam 2_h_Sirig_Singget.json.br
+Ragam 2_h_Sirig_Singget,972,protobuf,none,527284,527284,542.473,1.0,58.315,Ragam 2_h_Sirig_Singget/Ragam 2_h_Sirig_Singget.pb
+Ragam 2_h_Sirig_Singget,972,protobuf,gzip,527284,463587,476.941,1.1374,63.351,Ragam 2_h_Sirig_Singget/Ragam 2_h_Sirig_Singget.pb.gz
+Ragam 2_h_Sirig_Singget,972,protobuf,brotli,527284,419921,432.017,1.2557,66.803,Ragam 2_h_Sirig_Singget/Ragam 2_h_Sirig_Singget.pb.br
+Ragam 2_h_Sirig_Singget,972,qd_protobuf,none,170939,170939,175.863,1.0,86.486,Ragam 2_h_Sirig_Singget/Ragam 2_h_Sirig_Singget.qd.pb
+Ragam 2_h_Sirig_Singget,972,qd_protobuf,gzip,170939,140850,144.907,1.2136,88.865,Ragam 2_h_Sirig_Singget/Ragam 2_h_Sirig_Singget.qd.pb.gz
+Ragam 2_h_Sirig_Singget,972,qd_protobuf,brotli,170939,125962,129.591,1.3571,90.042,Ragam 2_h_Sirig_Singget/Ragam 2_h_Sirig_Singget.qd.pb.br
+Ragam 3_a_Ngrayung Koncer_Tumpang Tali_Singget Sagah,816,json,none,1065087,1065087,1305.254,1.0,0.0,Ragam 3_a_Ngrayung Koncer_Tumpang Tali_Singget Sagah/Ragam 3_a_Ngrayung Koncer_Tumpang Tali_Singget Sagah.json
+Ragam 3_a_Ngrayung Koncer_Tumpang Tali_Singget Sagah,816,json,gzip,1065087,373644,457.897,2.8505,64.919,Ragam 3_a_Ngrayung Koncer_Tumpang Tali_Singget Sagah/Ragam 3_a_Ngrayung Koncer_Tumpang Tali_Singget Sagah.json.gz
+Ragam 3_a_Ngrayung Koncer_Tumpang Tali_Singget Sagah,816,json,brotli,1065087,255375,312.96,4.1707,76.023,Ragam 3_a_Ngrayung Koncer_Tumpang Tali_Singget Sagah/Ragam 3_a_Ngrayung Koncer_Tumpang Tali_Singget Sagah.json.br
+Ragam 3_a_Ngrayung Koncer_Tumpang Tali_Singget Sagah,816,protobuf,none,442605,442605,542.408,1.0,58.444,Ragam 3_a_Ngrayung Koncer_Tumpang Tali_Singget Sagah/Ragam 3_a_Ngrayung Koncer_Tumpang Tali_Singget Sagah.pb
+Ragam 3_a_Ngrayung Koncer_Tumpang Tali_Singget Sagah,816,protobuf,gzip,442605,382953,469.305,1.1558,64.045,Ragam 3_a_Ngrayung Koncer_Tumpang Tali_Singget Sagah/Ragam 3_a_Ngrayung Koncer_Tumpang Tali_Singget Sagah.pb.gz
+Ragam 3_a_Ngrayung Koncer_Tumpang Tali_Singget Sagah,816,protobuf,brotli,442605,344654,422.37,1.2842,67.641,Ragam 3_a_Ngrayung Koncer_Tumpang Tali_Singget Sagah/Ragam 3_a_Ngrayung Koncer_Tumpang Tali_Singget Sagah.pb.br
+Ragam 3_a_Ngrayung Koncer_Tumpang Tali_Singget Sagah,816,qd_protobuf,none,145027,145027,177.729,1.0,86.384,Ragam 3_a_Ngrayung Koncer_Tumpang Tali_Singget Sagah/Ragam 3_a_Ngrayung Koncer_Tumpang Tali_Singget Sagah.qd.pb
+Ragam 3_a_Ngrayung Koncer_Tumpang Tali_Singget Sagah,816,qd_protobuf,gzip,145027,119144,146.01,1.2172,88.814,Ragam 3_a_Ngrayung Koncer_Tumpang Tali_Singget Sagah/Ragam 3_a_Ngrayung Koncer_Tumpang Tali_Singget Sagah.qd.pb.gz
+Ragam 3_a_Ngrayung Koncer_Tumpang Tali_Singget Sagah,816,qd_protobuf,brotli,145027,105583,129.391,1.3736,90.087,Ragam 3_a_Ngrayung Koncer_Tumpang Tali_Singget Sagah/Ragam 3_a_Ngrayung Koncer_Tumpang Tali_Singget Sagah.qd.pb.br
+Ragam 3_b_Seblak Ngincik Atas-Bawah,852,json,none,1109700,1109700,1302.465,1.0,0.0,Ragam 3_b_Seblak Ngincik Atas-Bawah/Ragam 3_b_Seblak Ngincik Atas-Bawah.json
+Ragam 3_b_Seblak Ngincik Atas-Bawah,852,json,gzip,1109700,392239,460.374,2.8291,64.654,Ragam 3_b_Seblak Ngincik Atas-Bawah/Ragam 3_b_Seblak Ngincik Atas-Bawah.json.gz
+Ragam 3_b_Seblak Ngincik Atas-Bawah,852,json,brotli,1109700,267522,313.993,4.1481,75.892,Ragam 3_b_Seblak Ngincik Atas-Bawah/Ragam 3_b_Seblak Ngincik Atas-Bawah.json.br
+Ragam 3_b_Seblak Ngincik Atas-Bawah,852,protobuf,none,462136,462136,542.413,1.0,58.355,Ragam 3_b_Seblak Ngincik Atas-Bawah/Ragam 3_b_Seblak Ngincik Atas-Bawah.pb
+Ragam 3_b_Seblak Ngincik Atas-Bawah,852,protobuf,gzip,462136,403501,473.593,1.1453,63.639,Ragam 3_b_Seblak Ngincik Atas-Bawah/Ragam 3_b_Seblak Ngincik Atas-Bawah.pb.gz
+Ragam 3_b_Seblak Ngincik Atas-Bawah,852,protobuf,brotli,462136,362739,425.75,1.274,67.312,Ragam 3_b_Seblak Ngincik Atas-Bawah/Ragam 3_b_Seblak Ngincik Atas-Bawah.pb.br
+Ragam 3_b_Seblak Ngincik Atas-Bawah,852,qd_protobuf,none,151061,151061,177.302,1.0,86.387,Ragam 3_b_Seblak Ngincik Atas-Bawah/Ragam 3_b_Seblak Ngincik Atas-Bawah.qd.pb
+Ragam 3_b_Seblak Ngincik Atas-Bawah,852,qd_protobuf,gzip,151061,122920,144.272,1.2289,88.923,Ragam 3_b_Seblak Ngincik Atas-Bawah/Ragam 3_b_Seblak Ngincik Atas-Bawah.qd.pb.gz
+Ragam 3_b_Seblak Ngincik Atas-Bawah,852,qd_protobuf,brotli,151061,109272,128.254,1.3824,90.153,Ragam 3_b_Seblak Ngincik Atas-Bawah/Ragam 3_b_Seblak Ngincik Atas-Bawah.qd.pb.br
+Ragam 3_c_Lembean_Singget,1164,json,none,1513869,1513869,1300.575,1.0,0.0,Ragam 3_c_Lembean_Singget/Ragam 3_c_Lembean_Singget.json
+Ragam 3_c_Lembean_Singget,1164,json,gzip,1513869,536852,461.213,2.8199,64.538,Ragam 3_c_Lembean_Singget/Ragam 3_c_Lembean_Singget.json.gz
+Ragam 3_c_Lembean_Singget,1164,json,brotli,1513869,350414,301.043,4.3202,76.853,Ragam 3_c_Lembean_Singget/Ragam 3_c_Lembean_Singget.json.br
+Ragam 3_c_Lembean_Singget,1164,protobuf,none,631542,631542,542.562,1.0,58.283,Ragam 3_c_Lembean_Singget/Ragam 3_c_Lembean_Singget.pb
+Ragam 3_c_Lembean_Singget,1164,protobuf,gzip,631542,555306,477.067,1.1373,63.319,Ragam 3_c_Lembean_Singget/Ragam 3_c_Lembean_Singget.pb.gz
+Ragam 3_c_Lembean_Singget,1164,protobuf,brotli,631542,484485,416.224,1.3035,67.997,Ragam 3_c_Lembean_Singget/Ragam 3_c_Lembean_Singget.pb.br
+Ragam 3_c_Lembean_Singget,1164,qd_protobuf,none,187808,187808,161.347,1.0,87.594,Ragam 3_c_Lembean_Singget/Ragam 3_c_Lembean_Singget.qd.pb
+Ragam 3_c_Lembean_Singget,1164,qd_protobuf,gzip,187808,150188,129.027,1.2505,90.079,Ragam 3_c_Lembean_Singget/Ragam 3_c_Lembean_Singget.qd.pb.gz
+Ragam 3_c_Lembean_Singget,1164,qd_protobuf,brotli,187808,134578,115.617,1.3955,91.11,Ragam 3_c_Lembean_Singget/Ragam 3_c_Lembean_Singget.qd.pb.br
+Ragam 3_d_Tumpang Tali_Munyer Puser Seblak Sampur_Singget,972,json,none,1268965,1268965,1305.52,1.0,0.0,Ragam 3_d_Tumpang Tali_Munyer Puser Seblak Sampur_Singget/Ragam 3_d_Tumpang Tali_Munyer Puser Seblak Sampur_Singget.json
+Ragam 3_d_Tumpang Tali_Munyer Puser Seblak Sampur_Singget,972,json,gzip,1268965,445983,458.83,2.8453,64.855,Ragam 3_d_Tumpang Tali_Munyer Puser Seblak Sampur_Singget/Ragam 3_d_Tumpang Tali_Munyer Puser Seblak Sampur_Singget.json.gz
+Ragam 3_d_Tumpang Tali_Munyer Puser Seblak Sampur_Singget,972,json,brotli,1268965,305116,313.905,4.159,75.956,Ragam 3_d_Tumpang Tali_Munyer Puser Seblak Sampur_Singget/Ragam 3_d_Tumpang Tali_Munyer Puser Seblak Sampur_Singget.json.br
+Ragam 3_d_Tumpang Tali_Munyer Puser Seblak Sampur_Singget,972,protobuf,none,527318,527318,542.508,1.0,58.445,Ragam 3_d_Tumpang Tali_Munyer Puser Seblak Sampur_Singget/Ragam 3_d_Tumpang Tali_Munyer Puser Seblak Sampur_Singget.pb
+Ragam 3_d_Tumpang Tali_Munyer Puser Seblak Sampur_Singget,972,protobuf,gzip,527318,459363,472.596,1.1479,63.8,Ragam 3_d_Tumpang Tali_Munyer Puser Seblak Sampur_Singget/Ragam 3_d_Tumpang Tali_Munyer Puser Seblak Sampur_Singget.pb.gz
+Ragam 3_d_Tumpang Tali_Munyer Puser Seblak Sampur_Singget,972,protobuf,brotli,527318,414626,426.57,1.2718,67.326,Ragam 3_d_Tumpang Tali_Munyer Puser Seblak Sampur_Singget/Ragam 3_d_Tumpang Tali_Munyer Puser Seblak Sampur_Singget.pb.br
+Ragam 3_d_Tumpang Tali_Munyer Puser Seblak Sampur_Singget,972,qd_protobuf,none,173311,173311,178.303,1.0,86.342,Ragam 3_d_Tumpang Tali_Munyer Puser Seblak Sampur_Singget/Ragam 3_d_Tumpang Tali_Munyer Puser Seblak Sampur_Singget.qd.pb
+Ragam 3_d_Tumpang Tali_Munyer Puser Seblak Sampur_Singget,972,qd_protobuf,gzip,173311,142127,146.221,1.2194,88.8,Ragam 3_d_Tumpang Tali_Munyer Puser Seblak Sampur_Singget/Ragam 3_d_Tumpang Tali_Munyer Puser Seblak Sampur_Singget.qd.pb.gz
+Ragam 3_d_Tumpang Tali_Munyer Puser Seblak Sampur_Singget,972,qd_protobuf,brotli,173311,126110,129.743,1.3743,90.062,Ragam 3_d_Tumpang Tali_Munyer Puser Seblak Sampur_Singget/Ragam 3_d_Tumpang Tali_Munyer Puser Seblak Sampur_Singget.qd.pb.br
+Ragam 3_e_Konceran_Singget_Sirig,1632,json,none,2125586,2125586,1302.442,1.0,0.0,Ragam 3_e_Konceran_Singget_Sirig/Ragam 3_e_Konceran_Singget_Sirig.json
+Ragam 3_e_Konceran_Singget_Sirig,1632,json,gzip,2125586,749691,459.369,2.8353,64.73,Ragam 3_e_Konceran_Singget_Sirig/Ragam 3_e_Konceran_Singget_Sirig.json.gz
+Ragam 3_e_Konceran_Singget_Sirig,1632,json,brotli,2125586,507466,310.947,4.1886,76.126,Ragam 3_e_Konceran_Singget_Sirig/Ragam 3_e_Konceran_Singget_Sirig.json.br
+Ragam 3_e_Konceran_Singget_Sirig,1632,protobuf,none,885673,885673,542.692,1.0,58.333,Ragam 3_e_Konceran_Singget_Sirig/Ragam 3_e_Konceran_Singget_Sirig.pb
+Ragam 3_e_Konceran_Singget_Sirig,1632,protobuf,gzip,885673,773859,474.178,1.1445,63.593,Ragam 3_e_Konceran_Singget_Sirig/Ragam 3_e_Konceran_Singget_Sirig.pb.gz
+Ragam 3_e_Konceran_Singget_Sirig,1632,protobuf,brotli,885673,697954,427.668,1.269,67.164,Ragam 3_e_Konceran_Singget_Sirig/Ragam 3_e_Konceran_Singget_Sirig.pb.br
+Ragam 3_e_Konceran_Singget_Sirig,1632,qd_protobuf,none,282239,282239,172.941,1.0,86.722,Ragam 3_e_Konceran_Singget_Sirig/Ragam 3_e_Konceran_Singget_Sirig.qd.pb
+Ragam 3_e_Konceran_Singget_Sirig,1632,qd_protobuf,gzip,282239,231508,141.855,1.2191,89.109,Ragam 3_e_Konceran_Singget_Sirig/Ragam 3_e_Konceran_Singget_Sirig.qd.pb.gz
+Ragam 3_e_Konceran_Singget_Sirig,1632,qd_protobuf,brotli,282239,206517,126.542,1.3667,90.284,Ragam 3_e_Konceran_Singget_Sirig/Ragam 3_e_Konceran_Singget_Sirig.qd.pb.br

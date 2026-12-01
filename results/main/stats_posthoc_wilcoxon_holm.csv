@@ -1,0 +1,145 @@
+metric,a,b,W,p_raw,median_diff_a_minus_b,p_holm,significant_0.05
+payload size,json+brotli,json+gzip,0.0,1.9073486328125e-06,-150092.5,6.866455078125e-05,True
+payload size,json+brotli,json+none,0.0,1.9073486328125e-06,-1032045.0,6.866455078125e-05,True
+payload size,json+brotli,protobuf+brotli,0.0,1.9073486328125e-06,-119743.5,6.866455078125e-05,True
+payload size,json+brotli,protobuf+gzip,0.0,1.9073486328125e-06,-160918.0,6.866455078125e-05,True
+payload size,json+brotli,protobuf+none,0.0,1.9073486328125e-06,-230581.5,6.866455078125e-05,True
+payload size,json+brotli,qd_protobuf+brotli,0.0,1.9073486328125e-06,195214.5,6.866455078125e-05,True
+payload size,json+brotli,qd_protobuf+gzip,0.0,1.9073486328125e-06,177534.5,6.866455078125e-05,True
+payload size,json+brotli,qd_protobuf+none,0.0,1.9073486328125e-06,146153.0,6.866455078125e-05,True
+payload size,json+gzip,json+none,0.0,1.9073486328125e-06,-881952.5,6.866455078125e-05,True
+payload size,json+gzip,protobuf+brotli,0.0,1.9073486328125e-06,30349.0,6.866455078125e-05,True
+payload size,json+gzip,protobuf+gzip,0.0,1.9073486328125e-06,-13286.0,6.866455078125e-05,True
+payload size,json+gzip,protobuf+none,0.0,1.9073486328125e-06,-81413.5,6.866455078125e-05,True
+payload size,json+gzip,qd_protobuf+brotli,0.0,1.9073486328125e-06,345307.0,6.866455078125e-05,True
+payload size,json+gzip,qd_protobuf+gzip,0.0,1.9073486328125e-06,327627.0,6.866455078125e-05,True
+payload size,json+gzip,qd_protobuf+none,0.0,1.9073486328125e-06,296564.0,6.866455078125e-05,True
+payload size,json+none,protobuf+brotli,0.0,1.9073486328125e-06,912301.5,6.866455078125e-05,True
+payload size,json+none,protobuf+gzip,0.0,1.9073486328125e-06,871145.5,6.866455078125e-05,True
+payload size,json+none,protobuf+none,0.0,1.9073486328125e-06,801463.5,6.866455078125e-05,True
+payload size,json+none,qd_protobuf+brotli,0.0,1.9073486328125e-06,1227259.5,6.866455078125e-05,True
+payload size,json+none,qd_protobuf+gzip,0.0,1.9073486328125e-06,1209579.5,6.866455078125e-05,True
+payload size,json+none,qd_protobuf+none,0.0,1.9073486328125e-06,1178516.5,6.866455078125e-05,True
+payload size,protobuf+brotli,protobuf+gzip,0.0,1.9073486328125e-06,-42840.5,6.866455078125e-05,True
+payload size,protobuf+brotli,protobuf+none,0.0,1.9073486328125e-06,-111593.5,6.866455078125e-05,True
+payload size,protobuf+brotli,qd_protobuf+brotli,0.0,1.9073486328125e-06,314958.0,6.866455078125e-05,True
+payload size,protobuf+brotli,qd_protobuf+gzip,0.0,1.9073486328125e-06,297278.0,6.866455078125e-05,True
+payload size,protobuf+brotli,qd_protobuf+none,0.0,1.9073486328125e-06,266215.0,6.866455078125e-05,True
+payload size,protobuf+gzip,protobuf+none,0.0,1.9073486328125e-06,-68710.0,6.866455078125e-05,True
+payload size,protobuf+gzip,qd_protobuf+brotli,0.0,1.9073486328125e-06,356114.0,6.866455078125e-05,True
+payload size,protobuf+gzip,qd_protobuf+gzip,0.0,1.9073486328125e-06,338434.0,6.866455078125e-05,True
+payload size,protobuf+gzip,qd_protobuf+none,0.0,1.9073486328125e-06,307371.0,6.866455078125e-05,True
+payload size,protobuf+none,qd_protobuf+brotli,0.0,1.9073486328125e-06,425796.0,6.866455078125e-05,True
+payload size,protobuf+none,qd_protobuf+gzip,0.0,1.9073486328125e-06,408116.0,6.866455078125e-05,True
+payload size,protobuf+none,qd_protobuf+none,0.0,1.9073486328125e-06,377053.0,6.866455078125e-05,True
+payload size,qd_protobuf+brotli,qd_protobuf+gzip,0.0,1.9073486328125e-06,-16159.5,6.866455078125e-05,True
+payload size,qd_protobuf+brotli,qd_protobuf+none,0.0,1.9073486328125e-06,-48631.0,6.866455078125e-05,True
+payload size,qd_protobuf+gzip,qd_protobuf+none,0.0,1.9073486328125e-06,-31493.0,6.866455078125e-05,True
+encode total (python),json+brotli,json+gzip,0.0,1.9073486328125e-06,1675.2743335,6.866455078125e-05,True
+encode total (python),json+brotli,json+none,0.0,1.9073486328125e-06,1907.62097025,6.866455078125e-05,True
+encode total (python),json+brotli,protobuf+brotli,0.0,1.9073486328125e-06,731.558289,6.866455078125e-05,True
+encode total (python),json+brotli,protobuf+gzip,0.0,1.9073486328125e-06,1917.121122,6.866455078125e-05,True
+encode total (python),json+brotli,protobuf+none,0.0,1.9073486328125e-06,1936.77404275,6.866455078125e-05,True
+encode total (python),json+brotli,qd_protobuf+brotli,0.0,1.9073486328125e-06,1396.357283,6.866455078125e-05,True
+encode total (python),json+brotli,qd_protobuf+gzip,0.0,1.9073486328125e-06,1929.654111,6.866455078125e-05,True
+encode total (python),json+brotli,qd_protobuf+none,0.0,1.9073486328125e-06,1936.6699250000001,6.866455078125e-05,True
+encode total (python),json+gzip,json+none,0.0,1.9073486328125e-06,232.34663675,6.866455078125e-05,True
+encode total (python),json+gzip,protobuf+brotli,0.0,1.9073486328125e-06,-918.7841185,6.866455078125e-05,True
+encode total (python),json+gzip,protobuf+gzip,0.0,1.9073486328125e-06,241.8467885,6.866455078125e-05,True
+encode total (python),json+gzip,protobuf+none,0.0,1.9073486328125e-06,261.49970924999997,6.866455078125e-05,True
+encode total (python),json+gzip,qd_protobuf+brotli,0.0,1.9073486328125e-06,-267.87143749999996,6.866455078125e-05,True
+encode total (python),json+gzip,qd_protobuf+gzip,0.0,1.9073486328125e-06,254.3797775,6.866455078125e-05,True
+encode total (python),json+gzip,qd_protobuf+none,0.0,1.9073486328125e-06,261.39559149999997,6.866455078125e-05,True
+encode total (python),json+none,protobuf+brotli,0.0,1.9073486328125e-06,-1151.1490724999999,6.866455078125e-05,True
+encode total (python),json+none,protobuf+gzip,0.0,1.9073486328125e-06,9.969181000000003,6.866455078125e-05,True
+encode total (python),json+none,protobuf+none,0.0,1.9073486328125e-06,29.204217749999998,6.866455078125e-05,True
+encode total (python),json+none,qd_protobuf+brotli,0.0,1.9073486328125e-06,-490.40023599999995,6.866455078125e-05,True
+encode total (python),json+none,qd_protobuf+gzip,0.0,1.9073486328125e-06,22.18383525,6.866455078125e-05,True
+encode total (python),json+none,qd_protobuf+none,0.0,1.9073486328125e-06,29.0631805,6.866455078125e-05,True
+encode total (python),protobuf+brotli,protobuf+gzip,0.0,1.9073486328125e-06,1160.7714502499998,6.866455078125e-05,True
+encode total (python),protobuf+brotli,protobuf+none,0.0,1.9073486328125e-06,1179.56089,6.866455078125e-05,True
+encode total (python),protobuf+brotli,qd_protobuf+brotli,0.0,1.9073486328125e-06,667.1423852499998,6.866455078125e-05,True
+encode total (python),protobuf+brotli,qd_protobuf+gzip,0.0,1.9073486328125e-06,1173.0202315,6.866455078125e-05,True
+encode total (python),protobuf+brotli,qd_protobuf+none,0.0,1.9073486328125e-06,1179.6923404999998,6.866455078125e-05,True
+encode total (python),protobuf+gzip,protobuf+none,0.0,1.9073486328125e-06,19.585024750000002,6.866455078125e-05,True
+encode total (python),protobuf+gzip,qd_protobuf+brotli,0.0,1.9073486328125e-06,-500.6210135,6.866455078125e-05,True
+encode total (python),protobuf+gzip,qd_protobuf+gzip,0.0,1.9073486328125e-06,12.762193750000002,6.866455078125e-05,True
+encode total (python),protobuf+gzip,qd_protobuf+none,0.0,1.9073486328125e-06,19.955723749999997,6.866455078125e-05,True
+encode total (python),protobuf+none,qd_protobuf+brotli,0.0,1.9073486328125e-06,-519.32866575,6.866455078125e-05,True
+encode total (python),protobuf+none,qd_protobuf+gzip,0.0,1.9073486328125e-06,-7.039854249999999,6.866455078125e-05,True
+encode total (python),qd_protobuf+brotli,qd_protobuf+gzip,0.0,1.9073486328125e-06,512.450737,6.866455078125e-05,True
+encode total (python),qd_protobuf+brotli,qd_protobuf+none,0.0,1.9073486328125e-06,519.1938062500001,6.866455078125e-05,True
+encode total (python),qd_protobuf+gzip,qd_protobuf+none,0.0,1.9073486328125e-06,7.0259895000000006,6.866455078125e-05,True
+encode total (python),protobuf+none,qd_protobuf+none,68.0,0.17685317993164062,-0.003666750000000718,0.17685317993164062,False
+decode total (python),json+brotli,json+gzip,0.0,1.9073486328125e-06,-0.5381652499999987,6.866455078125e-05,True
+decode total (python),json+brotli,json+none,0.0,1.9073486328125e-06,4.510965000000001,6.866455078125e-05,True
+decode total (python),json+brotli,protobuf+brotli,0.0,1.9073486328125e-06,13.31171175,6.866455078125e-05,True
+decode total (python),json+brotli,protobuf+gzip,0.0,1.9073486328125e-06,15.057693749999999,6.866455078125e-05,True
+decode total (python),json+brotli,protobuf+none,0.0,1.9073486328125e-06,17.81716875,6.866455078125e-05,True
+decode total (python),json+brotli,qd_protobuf+brotli,0.0,1.9073486328125e-06,17.47285375,6.866455078125e-05,True
+decode total (python),json+brotli,qd_protobuf+gzip,0.0,1.9073486328125e-06,17.8026495,6.866455078125e-05,True
+decode total (python),json+brotli,qd_protobuf+none,0.0,1.9073486328125e-06,18.9391175,6.866455078125e-05,True
+decode total (python),json+gzip,json+none,0.0,1.9073486328125e-06,5.0133030000000005,6.866455078125e-05,True
+decode total (python),json+gzip,protobuf+brotli,0.0,1.9073486328125e-06,14.09393275,6.866455078125e-05,True
+decode total (python),json+gzip,protobuf+gzip,0.0,1.9073486328125e-06,15.922815,6.866455078125e-05,True
+decode total (python),json+gzip,protobuf+none,0.0,1.9073486328125e-06,18.444435249999998,6.866455078125e-05,True
+decode total (python),json+gzip,qd_protobuf+brotli,0.0,1.9073486328125e-06,18.155862749999997,6.866455078125e-05,True
+decode total (python),json+gzip,qd_protobuf+gzip,0.0,1.9073486328125e-06,18.527720000000002,6.866455078125e-05,True
+decode total (python),json+gzip,qd_protobuf+none,0.0,1.9073486328125e-06,19.5231735,6.866455078125e-05,True
+decode total (python),json+none,protobuf+brotli,0.0,1.9073486328125e-06,8.667325250000001,6.866455078125e-05,True
+decode total (python),json+none,protobuf+gzip,0.0,1.9073486328125e-06,10.489262499999999,6.866455078125e-05,True
+decode total (python),json+none,protobuf+none,0.0,1.9073486328125e-06,13.2487375,6.866455078125e-05,True
+decode total (python),json+none,qd_protobuf+brotli,0.0,1.9073486328125e-06,12.84609475,6.866455078125e-05,True
+decode total (python),json+none,qd_protobuf+gzip,0.0,1.9073486328125e-06,13.23421825,6.866455078125e-05,True
+decode total (python),json+none,qd_protobuf+none,0.0,1.9073486328125e-06,14.370686249999999,6.866455078125e-05,True
+decode total (python),protobuf+brotli,protobuf+gzip,0.0,1.9073486328125e-06,1.82879325,6.866455078125e-05,True
+decode total (python),protobuf+brotli,protobuf+none,0.0,1.9073486328125e-06,4.357973,6.866455078125e-05,True
+decode total (python),protobuf+brotli,qd_protobuf+brotli,0.0,1.9073486328125e-06,3.985784749999999,6.866455078125e-05,True
+decode total (python),protobuf+brotli,qd_protobuf+gzip,0.0,1.9073486328125e-06,4.403920749999999,6.866455078125e-05,True
+decode total (python),protobuf+brotli,qd_protobuf+none,0.0,1.9073486328125e-06,5.4741885,6.866455078125e-05,True
+decode total (python),protobuf+gzip,protobuf+none,0.0,1.9073486328125e-06,2.5144845,6.866455078125e-05,True
+decode total (python),protobuf+gzip,qd_protobuf+brotli,0.0,1.9073486328125e-06,2.1659447499999995,6.866455078125e-05,True
+decode total (python),protobuf+gzip,qd_protobuf+gzip,0.0,1.9073486328125e-06,2.589936,6.866455078125e-05,True
+decode total (python),protobuf+gzip,qd_protobuf+none,0.0,1.9073486328125e-06,3.6563225,6.866455078125e-05,True
+decode total (python),protobuf+none,qd_protobuf+brotli,0.0,1.9073486328125e-06,-0.39002824999999985,6.866455078125e-05,True
+decode total (python),protobuf+none,qd_protobuf+none,0.0,1.9073486328125e-06,1.0504729999999998,6.866455078125e-05,True
+decode total (python),qd_protobuf+brotli,qd_protobuf+none,0.0,1.9073486328125e-06,1.40332925,6.866455078125e-05,True
+decode total (python),qd_protobuf+brotli,qd_protobuf+gzip,0.0,1.9073486328125e-06,0.37185725000000014,6.866455078125e-05,True
+decode total (python),qd_protobuf+gzip,qd_protobuf+none,0.0,1.9073486328125e-06,1.0342012500000002,6.866455078125e-05,True
+decode total (python),protobuf+none,qd_protobuf+gzip,75.0,0.2773551940917969,0.038077999999999945,0.2773551940917969,False
+client fetch+decode (browser),json+brotli,protobuf+gzip,0.0,1.9073486328125e-06,7.49999999953434,6.866455078125e-05,True
+client fetch+decode (browser),json+brotli,qd_protobuf+gzip,0.0,1.9073486328125e-06,9.450000000186265,6.866455078125e-05,True
+client fetch+decode (browser),json+brotli,qd_protobuf+brotli,0.0,1.9073486328125e-06,8.37499999976717,6.866455078125e-05,True
+client fetch+decode (browser),json+brotli,protobuf+none,0.0,1.9073486328125e-06,9.0,6.866455078125e-05,True
+client fetch+decode (browser),json+gzip,qd_protobuf+brotli,0.0,1.9073486328125e-06,5.524999999674038,6.866455078125e-05,True
+client fetch+decode (browser),json+gzip,qd_protobuf+gzip,0.0,1.9073486328125e-06,7.1000000000931305,6.866455078125e-05,True
+client fetch+decode (browser),json+gzip,qd_protobuf+none,0.0,1.9073486328125e-06,7.649999999906868,6.866455078125e-05,True
+client fetch+decode (browser),json+gzip,protobuf+gzip,0.0,1.9073486328125e-06,4.62499999976717,6.866455078125e-05,True
+client fetch+decode (browser),json+none,qd_protobuf+none,0.0,1.9073486328125e-06,5.500000000000001,6.866455078125e-05,True
+client fetch+decode (browser),protobuf+brotli,protobuf+gzip,0.0,1.9073486328125e-06,3.6249999997671694,6.866455078125e-05,True
+client fetch+decode (browser),protobuf+brotli,qd_protobuf+brotli,0.0,1.9073486328125e-06,4.800000000279397,6.866455078125e-05,True
+client fetch+decode (browser),protobuf+brotli,qd_protobuf+gzip,0.0,1.9073486328125e-06,5.8250000001862645,6.866455078125e-05,True
+client fetch+decode (browser),json+none,protobuf+none,0.0,1.9073486328125e-06,4.375000000000001,6.866455078125e-05,True
+client fetch+decode (browser),protobuf+gzip,qd_protobuf+gzip,1.0,3.814697265625e-06,1.8249999997206032,8.7738037109375e-05,True
+client fetch+decode (browser),protobuf+gzip,qd_protobuf+none,7.0,3.62396240234375e-05,2.6000000000931323,0.000797271728515625,True
+client fetch+decode (browser),json+gzip,json+none,0.0,8.832385863081277e-05,1.8249999997206041,0.0018548010312470682,True
+client fetch+decode (browser),protobuf+none,qd_protobuf+brotli,0.0,8.832385863081277e-05,-0.5749999999534339,0.0018548010312470682,True
+client fetch+decode (browser),protobuf+brotli,qd_protobuf+none,0.0,8.832385863081277e-05,6.875,0.0018548010312470682,True
+client fetch+decode (browser),json+brotli,qd_protobuf+none,0.0,8.832385863081277e-05,10.725000000093132,0.0018548010312470682,True
+client fetch+decode (browser),json+none,protobuf+gzip,0.0,8.844915021211901e-05,2.5499999998137355,0.0018548010312470682,True
+client fetch+decode (browser),json+brotli,json+gzip,0.0,8.844915021211901e-05,2.7000000001862636,0.0018548010312470682,True
+client fetch+decode (browser),json+brotli,protobuf+brotli,0.0,8.844915021211901e-05,3.6250000002328315,0.0018548010312470682,True
+client fetch+decode (browser),json+gzip,protobuf+none,0.0,8.844915021211901e-05,6.25,0.0018548010312470682,True
+client fetch+decode (browser),json+brotli,json+none,0.0,8.844915021211901e-05,4.499999999767169,0.0018548010312470682,True
+client fetch+decode (browser),protobuf+brotli,protobuf+none,0.0,8.844915021211901e-05,5.5499999998137355,0.0018548010312470682,True
+client fetch+decode (browser),protobuf+gzip,protobuf+none,0.0,8.844915021211901e-05,1.575000000651925,0.0018548010312470682,True
+client fetch+decode (browser),json+none,qd_protobuf+brotli,0.0,8.844915021211901e-05,3.5,0.0018548010312470682,True
+client fetch+decode (browser),json+none,qd_protobuf+gzip,0.0,8.844915021211901e-05,4.800000000279397,0.0018548010312470682,True
+client fetch+decode (browser),json+none,protobuf+brotli,11.0,0.0001049041748046875,-0.8250000001862645,0.0018548010312470682,True
+client fetch+decode (browser),qd_protobuf+brotli,qd_protobuf+none,17.0,0.0003948211669921875,1.6000000000931323,0.0027637481689453125,True
+client fetch+decode (browser),qd_protobuf+brotli,qd_protobuf+gzip,15.0,0.0007787676862143366,1.099999999627471,0.00467260611728602,True
+client fetch+decode (browser),json+gzip,protobuf+brotli,20.5,0.001590531268540196,0.8999999999068677,0.00795265634270098,True
+client fetch+decode (browser),qd_protobuf+gzip,qd_protobuf+none,33.5,0.013318219794158174,0.45000000041909516,0.0532728791766327,False
+client fetch+decode (browser),protobuf+none,qd_protobuf+none,39.0,0.02422372469374016,0.9250000000465661,0.07267117408122048,False
+client fetch+decode (browser),protobuf+gzip,qd_protobuf+brotli,67.0,0.16495704650878906,0.8500000003259629,0.3299140930175781,False
+client fetch+decode (browser),protobuf+none,qd_protobuf+gzip,92.5,0.6406861287492027,0.3749999997671698,0.6406861287492027,False
