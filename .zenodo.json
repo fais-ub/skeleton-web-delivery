@@ -1,0 +1,12 @@
+{
+  "title": "skeleton-web-delivery: benchmark code for compact web and mobile delivery of 3D dance skeleton data",
+  "upload_type": "software",
+  "description": "Code for extracting MediaPipe skeletons from traditional-dance video, encoding them as JSON, Protocol Buffers, and quantized delta (QD) with Gzip/Brotli, verifying equivalence, and benchmarking payload size, server and browser processing time, and time-to-ready under emulated networks. Skeleton data are available from the corresponding author on request.",
+  "creators": [
+    {"name": "Al Huda, Fais", "affiliation": "Universitas Brawijaya"},
+    {"name": "Tolle, Herman", "affiliation": "Universitas Brawijaya"},
+    {"name": "Adi, Sugeng Susilo", "affiliation": "Universitas Brawijaya"}
+  ],
+  "license": "MIT",
+  "keywords": ["intangible cultural heritage", "dance", "skeleton", "pose estimation", "web delivery", "quantization", "protocol buffers", "brotli"]
+}
